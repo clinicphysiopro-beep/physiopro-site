@@ -84,3 +84,7 @@
   .fq-hint { font-size:.95rem; }
 }
 @media (prefers-reduced-motion: reduce) { .fq-page *, .fq-page *::before, .fq-page *::after, .fn-q *, .fn-q *::before, .fn-q *::after { transition:none !important; animation:none !important; scroll-behavior:auto !important; } }
+
+/* Lane A RC: direct WhatsApp path for visitors who prefer not to answer */
+.fq-skip { margin:14px 0 0; color:var(--text-2); font-size:.92rem; line-height:1.5; }
+.fq-skip a { display:flex; align-items:center; width:fit-content; min-height:44px; margin-top:4px; font-weight:700; color:var(--text); text-decoration:underline; text-underline-offset:3px; }

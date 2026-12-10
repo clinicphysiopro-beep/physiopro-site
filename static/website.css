@@ -5352,3 +5352,32 @@ p {
         opacity: 1 !important;
     }
 }
+
+/* D03 mobile usability (2026-12-03, preview copy only): >=44px touch targets for nav toggle and footer links on touch/narrow screens.
+   Additive; no layout or wording change on desktop. */
+@media (max-width: 980px), (pointer: coarse) {
+    .nav-toggle {
+        width: 44px;
+        height: 44px;
+    }
+
+    .footer-nav a,
+    .footer-contact a,
+    .footer-socials__group a,
+    .footer-legal a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+    }
+
+    .footer-nav a {
+        display: flex;
+    }
+
+    .soft-link,
+    .process-bridge-link {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+    }
+}

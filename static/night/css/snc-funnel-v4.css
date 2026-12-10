@@ -60,3 +60,10 @@ html.snc-hook-pending [data-entry-hook] { visibility:hidden; }
 /* Heading margins: h3 inside funnel components inherited the browser default (1em above and below), which opened large gaps. */
 .fn-steps h3, .fn-pillars h3, .fn-compare__col h3 { margin-top:0; }
 .fn-steps h3, .fn-pillars h3 { margin-bottom:0; }
+
+/* Lane A RC: responsive <picture> wrappers keep existing img layout */
+.fn-photo picture, .fn-founder picture { display:contents; }
+.fn-microcopy.fn-next { color:var(--text-on-image); }
+/* Lane A RC: keep the arrow beside the label when a hero CTA label wraps on narrow phones */
+.fn-hero .fn-cta .btn__face { flex-wrap:nowrap; text-align:left; }
+.fn-hero .fn-cta .btn__face > span[aria-hidden] { flex:none; }
