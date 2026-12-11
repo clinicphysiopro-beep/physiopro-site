@@ -50,7 +50,7 @@ export const ASSISTANT_TOPICS = [
   {
     label: "Location",
     keywords: ["where", "location", "address", "hours", "open", "zona rio", "tijuana", "parking", "maps", "from san diego"],
-    answer: "PhysioPro is at Jose Maria Velazco 2632, Zona Urbana Rio Tijuana. Monday to Friday, 8:00 AM to 8:00 PM. Appointments are required.",
+    answer: "PhysioPro is at José María Velasco 2632, Zona Urbana Río Tijuana, 22010 Tijuana, B.C., Mexico. Monday – Friday 7:00 AM – 7:00 PM | Saturday 7:00 AM – 3:00 PM. Appointments are required.",
     ctaLabel: "Contact",
     ctaHref: "/contact.html",
   },

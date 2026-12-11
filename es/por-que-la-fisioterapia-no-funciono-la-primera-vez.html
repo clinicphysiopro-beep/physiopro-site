@@ -101,49 +101,170 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "LocalBusiness",
-      "@id": "https://physioprotijuana.com/#business",
-      "name": "PhysioPro",
+      "@type": "MedicalClinic",
+      "@id": "https://physioprotijuana.com/#clinic",
+      "name": "PhysioPro Rehab & Performance",
+      "alternateName": "PhysioPro Rehabilitación de Rendimiento",
       "url": "https://physioprotijuana.com/es/",
-      "inLanguage": "es",
-      "telephone": "+526634875859",
+      "logo": "https://physioprotijuana.com/static/physiopro-mark.png",
+      "image": "https://physioprotijuana.com/static/images/v3/gym.jpg",
+      "description": "Clínica de fisioterapia de rendimiento y rehabilitación deportiva en Zona Río, Tijuana, con evaluaciones clínicas uno a uno, tratamiento incluido en la primera sesión y rehabilitación progresiva de fuerza para atletas, adultos activos y pacientes de Tijuana y la región fronteriza.",
+      "telephone": "+52-663-487-5859",
+      "email": "lft.leonardo.machado@gmail.com",
+      "priceRange": "$$ ($750 MXN primera sesión)",
+      "currenciesAccepted": "MXN",
+      "paymentAccepted": "Cash, Bank Transfer",
+      "medicalSpecialty": [
+        "https://schema.org/Physiotherapy",
+        "https://schema.org/Musculoskeletal"
+      ],
+      "availableLanguage": [
+        {
+          "@type": "Language",
+          "name": "Spanish",
+          "alternateName": "es"
+        },
+        {
+          "@type": "Language",
+          "name": "English",
+          "alternateName": "en"
+        }
+      ],
+      "founder": {
+        "@type": "Person",
+        "name": "Leonardo Machado",
+        "honorificSuffix": "LFT",
+        "jobTitle": "Fisioterapeuta Licenciado y Fundador",
+        "url": "https://physioprotijuana.com/es/acerca-de-leonardo"
+      },
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Jose Maria Velazco 2632",
+        "streetAddress": "José María Velasco 2632",
         "addressLocality": "Tijuana",
         "addressRegion": "Baja California",
         "postalCode": "22010",
         "addressCountry": "MX"
       },
-      "openingHours": ["Mo-Fr 07:00-19:00", "Sa 07:00-15:00"],
-      "priceRange": "$$",
-      "image": "https://physioprotijuana.com/static/images/v3/gym.jpg",
-      "email": "lft.leonardo.machado@gmail.com",
-      "currenciesAccepted": "MXN",
-      "paymentAccepted": "Cash, Bank Transfer",
-      "hasMap": "https://maps.google.com/?q=Jose+Maria+Velazco+2632,+Zona+Urbana+Rio+Tijuana,+22010+Tijuana,+B.C.",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 32.5093,
-        "longitude": -117.0097
-      },
+      "hasMap": "https://maps.google.com/?q=Jos%C3%A9+Mar%C3%ADa+Velasco+2632,+Zona+Urbana+R%C3%ADo+Tijuana,+22010+Tijuana,+Baja+California,+Mexico",
       "areaServed": [
         {
           "@type": "City",
           "name": "Tijuana"
         },
         {
-          "@type": "AdministrativeArea",
-          "name": "Baja California"
+          "@type": "City",
+          "name": "Playas de Rosarito"
+        },
+        {
+          "@type": "City",
+          "name": "San Diego"
+        },
+        {
+          "@type": "City",
+          "name": "Chula Vista"
+        },
+        {
+          "@type": "Place",
+          "name": "Zona Urbana Río Tijuana"
+        },
+        {
+          "@type": "Place",
+          "name": "San Ysidro"
+        },
+        {
+          "@type": "Place",
+          "name": "Otay Ranch"
         }
       ],
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "07:00",
+          "closes": "19:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          "opens": "07:00",
+          "closes": "15:00"
+        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Servicios de Fisioterapia y Rehabilitación",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "price": "750",
+            "priceCurrency": "MXN",
+            "itemOffered": {
+              "@type": "PhysicalTherapy",
+              "name": "Evaluación Inicial de Fisioterapia y Tratamiento (Primera Sesión)",
+              "description": "Evaluación clínica uno a uno de dolor, movilidad, fuerza y calidad de movimiento con tratamiento incluido en la primera sesión y un plan personalizado de rehabilitación."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "PhysicalTherapy",
+              "name": "Rehabilitación Deportiva y Regreso al Deporte"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "PhysicalTherapy",
+              "name": "Rehabilitación de Ciática y Dolor de Espalda Baja"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "PhysicalTherapy",
+              "name": "Rehabilitación de Rodilla, LCA y Postquirúrgica"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "PhysicalTherapy",
+              "name": "Rehabilitación de Hombro, Cuello, Cadera y Tobillo"
+            }
+          }
+        ]
+      },
+      "potentialAction": {
+        "@type": "ReserveAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://wa.me/526634875859?text=Hola%2C%20me%20interesa%20agendar%20una%20evaluaci%C3%B3n%20en%20PhysioPro",
+          "inLanguage": [
+            "es",
+            "en"
+          ],
+          "actionPlatform": [
+            "https://schema.org/DesktopWebPlatform",
+            "https://schema.org/MobileWebPlatform"
+          ]
+        },
+        "result": {
+          "@type": "Reservation",
+          "name": "Cita de Fisioterapia"
+        }
+      },
       "sameAs": [
-        "https://www.facebook.com/profile.php?id=61580489080207",
         "https://www.instagram.com/physio_pro_recovery",
+        "https://www.facebook.com/profile.php?id=61580489080207",
         "https://www.tiktok.com/@physiopro0",
-        "https://www.threads.com/@physio_pro_recovery",
         "https://www.youtube.com/@PhysioProClinic",
-        "https://share.google/1glqPDzQIQxOqPNUn"
+        "https://www.threads.com/@physio_pro_recovery"
       ]
     }
     </script>
@@ -441,7 +562,8 @@
                     <a href="./preguntale-a-leonardo">Pregúntale a Leonardo</a>
                 </nav>
                 <div class="footer-contact">
-                    <p>Jose Maria Velazco 2632<br>Zona Urbana Río, Tijuana</p>
+                    <p>José María Velasco 2632<br>Zona Urbana Río Tijuana, 22010 Tijuana, B.C., México</p>
+                    <p>Estacionamiento en la calle frente a la clínica</p>
                     <p>Lunes a Viernes · 7:00 AM – 7:00 PM<br>Sábado · 7:00 AM – 3:00 PM<br>Domingo · Cerrado</p>
                     <p><a href="tel:+526634875859">+52 663 487 5859</a><br><a href="mailto:lft.leonardo.machado@gmail.com">lft.leonardo.machado@gmail.com</a></p>
                     <a class="footer-wa" href="https://wa.me/526634875859?text=Hola%2C%20me%20interesa%20agendar%20una%20evaluaci%C3%B3n%20en%20PhysioPro" target="_blank" rel="noopener noreferrer">WhatsApp</a>

@@ -862,9 +862,9 @@ const PHYSIO_TOPICS = [
     {
         label: "Location & hours",
         keywords: ["where", "location", "address", "hour", "open", "schedule", "tijuana", "zona rio", "park", "direction", "near"],
-        answer: "Jose Maria Velazco 2632, Zona Urbana Rio Tijuana. Monday–Friday, 8:00 AM–8:00 PM. Appointments required.",
+        answer: "José María Velasco 2632, Zona Urbana Río Tijuana, 22010 Tijuana, B.C., Mexico. Monday – Friday 7:00 AM – 7:00 PM | Saturday 7:00 AM – 3:00 PM. Appointments required.",
         ctaLabel: "Get Directions →",
-        ctaHref: "https://www.google.com/maps/search/Jose+Maria+Velazco+2632,+Zona+Urbana+Rio+Tijuana"
+        ctaHref: "https://www.google.com/maps/search/Jos%C3%A9+Mar%C3%ADa+Velasco+2632,+Zona+Urbana+R%C3%ADo+Tijuana,+22010+Tijuana,+Baja+California,+Mexico"
     },
     {
         label: "How to book",
