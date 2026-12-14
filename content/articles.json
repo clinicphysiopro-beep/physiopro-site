@@ -1,0 +1,240 @@
+[
+  {
+    "es": {
+      "slug": "fisioterapia-rodilla-lca-tijuana",
+      "title": "Rehab de LCA",
+      "heading": "Rehabilitación de rodilla y ligamento cruzado anterior",
+      "anchor": "/es/dolor-de-rodilla",
+      "stages": [
+        "Revisamos la movilidad, la marcha y la capacidad de cargar la rodilla.",
+        "Buscamos recuperar una marcha cómoda y la activación del cuádriceps, según las indicaciones de tu cirujano si hubo operación.",
+        "Progresamos fuerza de una pierna y control en tareas como subir escalones.",
+        "Antes de volver a saltar o cambiar de dirección, revisamos fuerza, aterrizajes y tolerancia al entrenamiento."
+      ],
+      "faq": [
+        "¿Se puede valorar una rodilla operada?",
+        "Sí. Trae tus indicaciones posoperatorias para que la valoración y la carga respeten el plan de tu cirujano."
+      ]
+    },
+    "en": {
+      "slug": "acl-knee-rehab-tijuana",
+      "title": "ACL rehab",
+      "heading": "Knee and ACL rehabilitation",
+      "anchor": "/knee-pain",
+      "stages": [
+        "We assess movement, walking and how much load the knee can tolerate.",
+        "We work on comfortable walking and quadriceps activation within any surgical restrictions.",
+        "We progress single-leg strength and control in tasks such as stepping up.",
+        "Before jumping or changing direction again, we reassess strength, landing and training tolerance."
+      ],
+      "faq": [
+        "Can you assess a knee after surgery?",
+        "Yes. Bring your postoperative instructions so assessment and loading can respect your surgeon’s plan."
+      ]
+    }
+  },
+  {
+    "es": {
+      "slug": "tratamiento-ciatica-espalda-baja-tijuana",
+      "title": "Fisio para ciática",
+      "heading": "Fisioterapia para ciática y dolor de espalda baja",
+      "anchor": "/es/dolor-de-espalda",
+      "stages": [
+        "Identificamos qué movimientos, posturas y cargas cambian tus síntomas.",
+        "Ajustamos las tareas que más te limitan y elegimos movimientos que toleres.",
+        "Progresamos la carga de piernas y tronco con base en tu respuesta.",
+        "Practicamos las tareas de trabajo o gimnasio que quieres retomar y definimos cómo progresarlas."
+      ],
+      "faq": [
+        "¿La valoración es igual para todos los casos?",
+        "No. El dolor que baja por la pierna puede tener distintas causas. La evaluación orienta el plan y si conviene una valoración médica."
+      ]
+    },
+    "en": {
+      "slug": "sciatica-low-back-pain-tijuana",
+      "title": "Sciatica rehab",
+      "heading": "Physical therapy for sciatica and low back pain",
+      "anchor": "/back-pain",
+      "stages": [
+        "We identify the movements, positions and loads that change your symptoms.",
+        "We adapt the tasks that limit you most and choose movements you can tolerate.",
+        "We build leg and trunk capacity based on how you respond.",
+        "We practice the work or gym tasks you want to return to and plan how to progress them."
+      ],
+      "faq": [
+        "Is the assessment the same for everyone?",
+        "No. Pain that travels down the leg can have different causes. An assessment guides the plan and helps determine if medical evaluation is appropriate."
+      ]
+    }
+  },
+  {
+    "es": {
+      "slug": "rehabilitacion-hombro-tijuana",
+      "title": "Rehab de hombro",
+      "heading": "Rehabilitación de hombro",
+      "anchor": "/es/dolor-de-hombro",
+      "stages": [
+        "Revisamos tu alcance, fuerza y los movimientos que te cuestan.",
+        "Ajustamos el rango y la carga para mantenerte activo según lo que toleres.",
+        "Progresamos fuerza al empujar, jalar o trabajar por arriba del hombro según tu objetivo.",
+        "Probamos las cargas y tareas que necesitas para el trabajo, el entrenamiento o el deporte."
+      ],
+      "faq": [
+        "¿Tengo que dejar de entrenar?",
+        "No necesariamente. La valoración ayuda a decidir qué mantener, qué ajustar y qué retomar después."
+      ]
+    },
+    "en": {
+      "slug": "shoulder-rehab-tijuana",
+      "title": "Shoulder rehab",
+      "heading": "Shoulder rehabilitation",
+      "anchor": "/shoulder-pain",
+      "stages": [
+        "We check reach, strength and the movements you find difficult.",
+        "We adjust range and load so you can stay active within your tolerance.",
+        "We build pushing, pulling or overhead strength according to your goal.",
+        "We retest the loads and tasks required for your work, training or sport."
+      ],
+      "faq": [
+        "Do I have to stop training?",
+        "Not necessarily. Your assessment helps decide what to keep, what to modify and what to reintroduce later."
+      ]
+    }
+  },
+  {
+    "es": {
+      "slug": "fisioterapia-deportiva-corredores-tijuana",
+      "title": "Fisio para corredores",
+      "heading": "Fisioterapia deportiva para corredores",
+      "anchor": "/es/regreso-a-correr",
+      "stages": [
+        "Revisamos kilometraje, cambios recientes de carga y las tareas que provocan síntomas.",
+        "Ajustamos volumen, superficie o ritmo según tu tolerancia.",
+        "Entrenamos pantorrilla, cadera y control a una pierna según los hallazgos.",
+        "Reintroducimos distancia o velocidad por separado y revisamos cómo respondes entre sesiones."
+      ],
+      "faq": [
+        "¿Tengo que llevar mis tenis?",
+        "Puedes traer tus tenis habituales y un registro de entrenamiento si lo tienes; ambos ayudan a entender tu carga reciente."
+      ]
+    },
+    "en": {
+      "slug": "sports-running-physical-therapy-tijuana",
+      "title": "Running rehab",
+      "heading": "Sports physical therapy for runners",
+      "anchor": "/return-to-running",
+      "stages": [
+        "We review mileage, recent workload changes and the tasks that bring on symptoms.",
+        "We adjust distance, surface or pace based on what you can tolerate.",
+        "We train calf strength, hip strength and single-leg control where the assessment identifies a need.",
+        "We reintroduce distance or speed separately and check how you respond between sessions."
+      ],
+      "faq": [
+        "Should I bring my running shoes?",
+        "Bring your usual shoes and your training log if you have one. They help us understand your recent workload."
+      ]
+    }
+  },
+  {
+    "es": {
+      "slug": "rehabilitacion-postoperatoria-tijuana",
+      "title": "Rehab posoperatoria",
+      "heading": "Rehabilitación posoperatoria",
+      "anchor": "/es/rehabilitacion-postquirurgica",
+      "stages": [
+        "Revisamos el procedimiento, las restricciones del cirujano y tu movilidad actual.",
+        "Trabajamos las tareas prioritarias respetando tus límites de apoyo y movimiento.",
+        "Progresamos carga y fuerza cuando tus indicaciones y tu respuesta lo permiten.",
+        "Revisamos metas como subir escaleras, trabajar o regresar al deporte sin adelantar etapas por calendario."
+      ],
+      "faq": [
+        "¿Qué debo llevar?",
+        "Trae las indicaciones de tu cirujano y el protocolo si te lo dieron. No sustituimos las revisiones con tu equipo quirúrgico."
+      ]
+    },
+    "en": {
+      "slug": "post-surgical-rehab-tijuana",
+      "title": "Post-surgery rehab",
+      "heading": "Post-surgical rehabilitation",
+      "anchor": "/post-surgical-rehab",
+      "stages": [
+        "We review the procedure, surgical restrictions and your current mobility.",
+        "We work on priority tasks within your weight-bearing and movement restrictions.",
+        "We progress loading and strength as your instructions and response allow.",
+        "We reassess goals such as stairs, work or sport rather than advancing solely by calendar."
+      ],
+      "faq": [
+        "What should I bring?",
+        "Bring your surgeon’s instructions and protocol if you received one. Rehabilitation does not replace follow-ups with your surgical team."
+      ]
+    }
+  },
+  {
+    "es": {
+      "slug": "fisioterapia-tobillo-esguince-tijuana",
+      "title": "Rehab de tobillo",
+      "heading": "Fisioterapia para esguince de tobillo",
+      "anchor": "/es/esguince-de-tobillo",
+      "stages": [
+        "Revisamos apoyo, movilidad y antecedentes de esguinces.",
+        "Ajustamos el apoyo y recuperamos movimientos necesarios para caminar.",
+        "Trabajamos fuerza de pantorrilla y equilibrio para tolerar más carga.",
+        "Revisamos control al saltar, frenar o cambiar de dirección si tu actividad lo requiere."
+      ],
+      "faq": [
+        "¿Siempre se necesita una radiografía?",
+        "No en todos los casos. Si hay dudas sobre una lesión ósea, te orientamos para valoración médica."
+      ]
+    },
+    "en": {
+      "slug": "ankle-sprain-rehab-tijuana",
+      "title": "Ankle sprain rehab",
+      "heading": "Physical therapy for an ankle sprain",
+      "anchor": "/ankle-sprain",
+      "stages": [
+        "We assess weight-bearing, mobility and your sprain history.",
+        "We adapt weight-bearing and restore movement needed for walking.",
+        "We build calf strength and balance to tolerate more load.",
+        "We reassess hopping, stopping or changing direction if your activity requires it."
+      ],
+      "faq": [
+        "Is an X-ray always needed?",
+        "Not in every case. If a bone injury is suspected, we recommend medical evaluation."
+      ]
+    }
+  },
+  {
+    "es": {
+      "slug": "fisioterapia-cerca-garita-san-ysidro",
+      "title": "Fisio desde San Ysidro",
+      "heading": "Fisioterapia en Tijuana para quienes cruzan desde San Ysidro",
+      "anchor": "/es/contacto",
+      "stages": [
+        "Empezamos con una valoración en Zona Río y revisamos tu objetivo y disponibilidad.",
+        "Recibes tratamiento en esa misma visita y acordamos las prioridades para seguir activo.",
+        "Progresamos fuerza con ejercicios que puedas continuar en casa o en tu gimnasio.",
+        "Revisamos tu respuesta y ajustamos el seguimiento al objetivo y a tus viajes."
+      ],
+      "faq": [
+        "¿Puedo hacer mi primera visita en inglés?",
+        "Sí. La atención se ofrece en inglés y español en Tijuana, México. El tiempo de cruce varía; planea margen para tu cita."
+      ]
+    },
+    "en": {
+      "slug": "physical-therapy-near-san-diego-border",
+      "title": "PT near San Ysidro",
+      "heading": "Physical therapy in Tijuana for visitors crossing from San Diego",
+      "anchor": "/tijuana-san-diego-physical-therapy",
+      "stages": [
+        "We start with an assessment in Zona Río, discuss your goals and talk through scheduling.",
+        "You receive treatment in that visit and we agree on priorities for staying active.",
+        "We build strength with exercises you can continue at home or at your gym.",
+        "We review your progress and adapt follow-up to your goals and travel."
+      ],
+      "faq": [
+        "Can I have my first visit in English?",
+        "Yes. Care is offered in English and Spanish in Tijuana, Mexico. Border wait times vary, so allow extra time for your appointment."
+      ]
+    }
+  }
+]

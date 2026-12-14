@@ -1,3 +1,4 @@
+import { buildContent } from "./build-content.mjs";
 import { cp, mkdir, readdir, readFile, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 
@@ -125,6 +126,8 @@ for (const directory of directories) {
     },
   });
 }
+
+await buildContent(dist);
 
 const entries = await readdir(dist);
 for (const entry of entries) {
