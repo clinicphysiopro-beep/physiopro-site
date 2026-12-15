@@ -1,3 +1,4 @@
+import { buildClusters } from "./build-cluster-guides.mjs";
 import { completePublicGuideIndex } from "./sitemap-guide-index.mjs";
 import { enrichClinicGraphs } from './clinic-entity.mjs';
 import { buildContent } from "./build-content.mjs";
@@ -130,6 +131,7 @@ for (const directory of directories) {
 }
 
 await buildContent(dist);
+await buildClusters(dist);
 const clinicGraphs = await enrichClinicGraphs(dist);
 console.log(`Verified clinic entity applied to ${clinicGraphs} JSON-LD nodes`);
 
