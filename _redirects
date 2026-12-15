@@ -1,3 +1,11 @@
+# Alternate English URLs: retain established canonicals.
+/en / 308
+/en/ / 308
+/en/contact /contact 308
+/en/what-we-treat /what-we-treat 308
+/en/sports-injuries /sports-injuries 308
+/en/pricing /first-session 308
+
 # Legacy .html URLs redirect to the extensionless canonical routes.
 /first-session.html /first-session 308
 /contact.html /contact 308
