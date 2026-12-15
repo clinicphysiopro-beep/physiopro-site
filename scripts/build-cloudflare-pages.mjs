@@ -1,3 +1,4 @@
+import { completePublicGuideIndex } from "./sitemap-guide-index.mjs";
 import { enrichClinicGraphs } from './clinic-entity.mjs';
 import { buildContent } from "./build-content.mjs";
 import { cp, mkdir, readdir, readFile, rm, writeFile } from "node:fs/promises";
@@ -131,6 +132,9 @@ for (const directory of directories) {
 await buildContent(dist);
 const clinicGraphs = await enrichClinicGraphs(dist);
 console.log(`Verified clinic entity applied to ${clinicGraphs} JSON-LD nodes`);
+
+const guideCount = await completePublicGuideIndex(dist);
+console.log(`Public guide index covers ${guideCount} canonical URLs`);
 
 const entries = await readdir(dist);
 for (const entry of entries) {
