@@ -34,7 +34,8 @@ test('each canonical clinic schema in the sitemap uses the same real entity, pri
       assert.match(c.hasMap,/query_place_id=ChIJGVcHMnRJ2YARQO8Mq7sJ0Zs/);
       assert.ok(c.sameAs.includes(c.hasMap));
       assert.ok(c.sameAs.every(u=>!/(doctoralia|tiktok|UCRDX)/i.test(u)));
-      assert.match(c.founder.sameAs[0],/^https:\/\/www\.doctoralia\.com\.mx\/perfil\//);
+      const founder=c.founder.sameAs?c.founder:named(source).find(n=>n?.['@id']===c.founder['@id']);
+      assert.match(founder.sameAs[0],/^https:\/\/www\.doctoralia\.com\.mx\/perfil\//);
       assert.ok(!['geo','aggregateRating','review','priceRange','currenciesAccepted','paymentAccepted','potentialAction'].some(k=>Object.hasOwn(c,k)));
       const offers=c.hasOfferCatalog.itemListElement;
       assert.equal(offers.length,5);

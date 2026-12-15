@@ -1,5 +1,6 @@
 import { wireSiteNavigation } from "./site-link-graph.mjs";
 import { buildVisitOrigins } from "./build-visit-origins.mjs";
+import { buildPublicEntityIndex } from './public-entity-index.mjs';
 import { buildClusters } from "./build-cluster-guides.mjs";
 import { completePublicGuideIndex } from "./sitemap-guide-index.mjs";
 import { enrichClinicGraphs } from './clinic-entity.mjs';
@@ -141,6 +142,8 @@ console.log(`Verified clinic entity applied to ${clinicGraphs} JSON-LD nodes`);
 
 const guideCount = await completePublicGuideIndex(dist);
 console.log(`Public guide index covers ${guideCount} canonical URLs`);
+const publicEntityIndex = await buildPublicEntityIndex(dist);
+console.log(`Public entity/llms-full coverage: ${JSON.stringify(publicEntityIndex)}`);
 
 const entries = await readdir(dist);
 for (const entry of entries) {
