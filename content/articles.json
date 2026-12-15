@@ -14,6 +14,10 @@
       "faq": [
         "¿Se puede valorar una rodilla operada?",
         "Sí. Trae tus indicaciones posoperatorias para que la valoración y la carga respeten el plan de tu cirujano."
+      ],
+      "related": [
+        "rehabilitacion-postoperatoria-tijuana",
+        "fisioterapia-deportiva-corredores-tijuana"
       ]
     },
     "en": {
@@ -30,6 +34,10 @@
       "faq": [
         "Can you assess a knee after surgery?",
         "Yes. Bring your postoperative instructions so assessment and loading can respect your surgeon’s plan."
+      ],
+      "related": [
+        "post-surgical-rehab-tijuana",
+        "sports-running-physical-therapy-tijuana"
       ]
     }
   },
@@ -48,6 +56,10 @@
       "faq": [
         "¿La valoración es igual para todos los casos?",
         "No. El dolor que baja por la pierna puede tener distintas causas. La evaluación orienta el plan y si conviene una valoración médica."
+      ],
+      "related": [
+        "fisioterapia-deportiva-corredores-tijuana",
+        "rehabilitacion-postoperatoria-tijuana"
       ]
     },
     "en": {
@@ -64,6 +76,10 @@
       "faq": [
         "Is the assessment the same for everyone?",
         "No. Pain that travels down the leg can have different causes. An assessment guides the plan and helps determine if medical evaluation is appropriate."
+      ],
+      "related": [
+        "sports-running-physical-therapy-tijuana",
+        "post-surgical-rehab-tijuana"
       ]
     }
   },
@@ -82,6 +98,10 @@
       "faq": [
         "¿Tengo que dejar de entrenar?",
         "No necesariamente. La valoración ayuda a decidir qué mantener, qué ajustar y qué retomar después."
+      ],
+      "related": [
+        "rehabilitacion-postoperatoria-tijuana",
+        "fisioterapia-rodilla-lca-tijuana"
       ]
     },
     "en": {
@@ -98,6 +118,10 @@
       "faq": [
         "Do I have to stop training?",
         "Not necessarily. Your assessment helps decide what to keep, what to modify and what to reintroduce later."
+      ],
+      "related": [
+        "post-surgical-rehab-tijuana",
+        "acl-knee-rehab-tijuana"
       ]
     }
   },
@@ -116,6 +140,10 @@
       "faq": [
         "¿Tengo que llevar mis tenis?",
         "Puedes traer tus tenis habituales y un registro de entrenamiento si lo tienes; ambos ayudan a entender tu carga reciente."
+      ],
+      "related": [
+        "fisioterapia-tobillo-esguince-tijuana",
+        "fisioterapia-rodilla-lca-tijuana"
       ]
     },
     "en": {
@@ -132,6 +160,10 @@
       "faq": [
         "Should I bring my running shoes?",
         "Bring your usual shoes and your training log if you have one. They help us understand your recent workload."
+      ],
+      "related": [
+        "ankle-sprain-rehab-tijuana",
+        "acl-knee-rehab-tijuana"
       ]
     }
   },
@@ -150,6 +182,10 @@
       "faq": [
         "¿Qué debo llevar?",
         "Trae las indicaciones de tu cirujano y el protocolo si te lo dieron. No sustituimos las revisiones con tu equipo quirúrgico."
+      ],
+      "related": [
+        "fisioterapia-rodilla-lca-tijuana",
+        "rehabilitacion-hombro-tijuana"
       ]
     },
     "en": {
@@ -166,6 +202,10 @@
       "faq": [
         "What should I bring?",
         "Bring your surgeon’s instructions and protocol if you received one. Rehabilitation does not replace follow-ups with your surgical team."
+      ],
+      "related": [
+        "acl-knee-rehab-tijuana",
+        "shoulder-rehab-tijuana"
       ]
     }
   },
@@ -184,6 +224,10 @@
       "faq": [
         "¿Siempre se necesita una radiografía?",
         "No en todos los casos. Si hay dudas sobre una lesión ósea, te orientamos para valoración médica."
+      ],
+      "related": [
+        "fisioterapia-deportiva-corredores-tijuana",
+        "fisioterapia-rodilla-lca-tijuana"
       ]
     },
     "en": {
@@ -200,6 +244,10 @@
       "faq": [
         "Is an X-ray always needed?",
         "Not in every case. If a bone injury is suspected, we recommend medical evaluation."
+      ],
+      "related": [
+        "sports-running-physical-therapy-tijuana",
+        "acl-knee-rehab-tijuana"
       ]
     }
   },
@@ -218,6 +266,10 @@
       "faq": [
         "¿Puedo hacer mi primera visita en inglés?",
         "Sí. La atención se ofrece en inglés y español en Tijuana, México. El tiempo de cruce varía; planea margen para tu cita."
+      ],
+      "related": [
+        "rehabilitacion-postoperatoria-tijuana",
+        "fisioterapia-deportiva-corredores-tijuana"
       ]
     },
     "en": {
@@ -234,6 +286,10 @@
       "faq": [
         "Can I have my first visit in English?",
         "Yes. Care is offered in English and Spanish in Tijuana, Mexico. Border wait times vary, so allow extra time for your appointment."
+      ],
+      "related": [
+        "post-surgical-rehab-tijuana",
+        "sports-running-physical-therapy-tijuana"
       ]
     }
   }
