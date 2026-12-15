@@ -17,7 +17,7 @@ function decode(value) {
   });
 }
 const text=s=>norm(decode(s.replace(/<[^>]+>/g,' ')));
-const allowedTags=new Set(['h1','h2','h3','h4','p','li','summary','dt','dd','figcaption','blockquote']);
+const allowedTags=new Set(['h1','h2','h3','h4','p','li','summary','dt','dd','figcaption','blockquote','caption','tr']);
 const neverVisible=new Set(['script','style','noscript','template','svg','iframe','form','button','select','input','textarea','nav','dialog']);
 const voidTags=new Set(['area','base','br','col','embed','hr','img','input','link','meta','param','source','track','wbr']);
 function visibleMain(html) {
@@ -160,5 +160,8 @@ export async function buildPublicEntityIndex(dist) {
   }
   const introduction=['# PhysioPro Rehab & Performance — Public site text','This file is a convenience export of published canonical page content. See the linked HTML for the source of record. This is not a Google ranking factor, a promise of AI citation, or medical advice. No private clinic materials are included.','Index: https://physioprotijuana.com/llms.txt'];
   await writeFile(path.join(dist,'llms-full.txt'),[...introduction,...blocks].join('\n\n---\n\n')+'\n');
+  const index=path.join(dist,'llms.txt');
+  const list=(await readFile(index,'utf8')).trimEnd();
+  await writeFile(index,list+'\n\n- [Full public text export]('+site+'/llms-full.txt)\n');
   return {covered,clinical,faq};
 }
