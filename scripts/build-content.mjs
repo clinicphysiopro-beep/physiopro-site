@@ -14,7 +14,7 @@ export async function buildContent(dist) {
     const es=lang==='es', other=es?'en':'es', p=pair[lang], url=base+route(lang,p);
     const title=p.title+(es?' en Zona Río, Tijuana | PhysioPro':' in Zona Río, Tijuana | PhysioPro');
     if(title.length>=60||!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(p.slug)||p.stages.length!==4||p.faq.length!==2) throw Error('Invalid entry: '+p.slug);
-    const map=['es','en'].map(l=>[l,base+route(l,pair[l])]);
+    const map=[['es','es'],['en','en'],['es-MX','es'],['en-US','en']].map(([locale,l])=>[locale,base+route(l,pair[l])]);
     const alternates=map.map(([l,u])=>'<link rel="alternate" hreflang="'+l+'" href="'+u+'">').join('');
     const first=es?'Primera visita: valoración y tratamiento en la misma cita por $750 MXN.':'First visit: assessment and treatment in the same appointment for $750 MXN.';
     const faq=[p.faq,es?['¿Cuánto cuesta la primera visita?',first]:['What does the first visit cost?',first]];

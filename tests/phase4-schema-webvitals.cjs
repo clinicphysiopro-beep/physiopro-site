@@ -54,7 +54,7 @@ async function view(browser, endpoint, url, mobile, run) {
         assert.equal(crumb['@type'],'BreadcrumbList');
         assert.deepEqual(crumb.itemListElement.map(x=>[x.position,x.item]),[[1,origin+(lang==='es'?'/es/':'/')],[2,origin+route]]);
         assert.equal(await p.locator('link[rel="canonical"]').getAttribute('href'),origin+route);
-        for (const l of ['en','es']) assert.equal(await p.locator('link[hreflang="'+l+'"]').getAttribute('href'),origin+'/'+l+'/'+pair[l].slug);
+        for (const [locale,l] of [['en','en'],['es','es'],['en-US','en'],['es-MX','es']]) assert.equal(await p.locator('link[hreflang="'+locale+'"]').getAttribute('href'),origin+'/'+l+'/'+pair[l].slug);
         pages++;
       });
     }
