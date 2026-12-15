@@ -1,3 +1,4 @@
+import { enrichClinicGraphs } from './clinic-entity.mjs';
 import { buildContent } from "./build-content.mjs";
 import { cp, mkdir, readdir, readFile, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
@@ -128,6 +129,8 @@ for (const directory of directories) {
 }
 
 await buildContent(dist);
+const clinicGraphs = await enrichClinicGraphs(dist);
+console.log(`Verified clinic entity applied to ${clinicGraphs} JSON-LD nodes`);
 
 const entries = await readdir(dist);
 for (const entry of entries) {

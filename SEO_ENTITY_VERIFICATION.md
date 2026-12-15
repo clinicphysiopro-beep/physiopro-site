@@ -1,0 +1,8 @@
+# PhysioPro clinic entity (staged only)
+
+- Canonical clinic ID: https://physioprotijuana.com/#clinic. Existing clinic nodes are normalized in the official Pages build after content generation. Other JSON-LD nodes and page copy are unchanged. The four protected funnel/assets directories are skipped unchanged.
+- Confirmed sources: bilingual official home pages for Instagram and matching exact Facebook profile ID; official bilingual Videos pages for the YouTube **handle**. The requested opaque YouTube channel ID could not be independently mapped to the published handle; no new TikTok handle is inferred, and the conflicting legacy handles/Threads are omitted from the canonical clinic's `sameAs`.
+- The Maps exact Place ID identifies the clinic and is used as `hasMap` and `sameAs`. Doctoralia is a practitioner profile rather than the clinic, so its URL is used only on the named founder `Person.sameAs`.
+- In-person service locale is Tijuana. Cross-border cities describe patient origin, not sites where the clinic delivers care. `MedicalClinic.medicalSpecialty` is the [Schema.org Physiotherapy enumeration](https://schema.org/Physiotherapy), not the separate intervention type PhysicalTherapy.
+- The confirmed $750 MXN offer is for the first visit (assessment and treatment at the same appointment). The selected rehabilitation services link to published canonical pages and are intentionally unpriced. No unconfirmed geo, USD/card/NFC, ratings, reviews or booking guarantees are introduced.
+- Reproduce: `npm run build && node --test tests/clinic-entity.test.mjs`. This is schema/entity consistency work, not proof of eligibility for a Google feature, search placement or AI citations.
