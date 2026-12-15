@@ -5,53 +5,118 @@
       "After a diagnosis, rehabilitation has two possible pathways: treatment without reconstruction or rehabilitation before and after surgery. Both rely on progressive exercise, but they are not the same program. After surgery, the instructions from your surgeon and the procedure you actually had take priority over any general timeline. This guide describes what we assess and track; it is not an exercise prescription or a clearance to return to sport."
     ],
     "stages": [
-      ["1. Establish a baseline and protect the knee",
-       "Bring your injury date, any medical or imaging reports, your work and sport demands, and examples of when the knee gives way. We check swelling, motion, your ability to activate the quadriceps, how you walk and how comfortably you transfer weight. A knee that cannot straighten because it appears physically blocked needs medical attention, not someone pushing it harder.",
-       "Without surgery, the early goal is to restore manageable daily function and reduce episodes of instability. Temporarily changing a task, such as avoiding fast turns at work or using a handrail on stairs, can help while we establish a baseline. We document any buckling, not just the pain rating, because a painless giving-way episode can still matter.",
-       "After reconstruction, bring the operative note or discharge instructions if you have them. A meniscus repair, cartilage procedure or other associated injury can change weight-bearing, brace use and bending limits. Follow your surgical team’s wound and medication instructions. Rehabilitation works within these boundaries; a textbook exercise is not permission to exceed them."],
-      ["2. Recover motion, walking and early strength",
-       "Once it is appropriate to load the knee, we work on the movements you need every day: getting up from a chair, using stairs and walking without constantly shifting off the affected side. Knee extension, quadriceps activation and the response to a gradual increase in activity are recorded over time. Comfort during a session is useful information, but the knee’s later swelling and next-day function matter too.",
-       "Without reconstruction, the plan can progress when the knee handles ordinary tasks more reliably. Repeated giving way, new locking or persistent swelling changes the plan and may call for medical reassessment instead of more demanding drills. If surgery is planned, preoperative rehabilitation may help improve movement and strength, within the limits advised by the treating team.",
-       "After reconstruction, approved exercise ranges and loads depend on your procedure, symptoms and restrictions. We communicate with the surgeon when milestones are not expected or when the written instructions are unclear. Do not try to match another patient’s knee-bend target, weight or workout after seeing it online."],
-      ["3. Build capacity and assess readiness to run",
-       "When the knee tolerates daily loading, we can make strength work more specific to the demands ahead. We compare quadriceps and hamstring performance where suitable, and watch how you control a single-leg task, decelerate, and absorb load. We look at how both legs have changed: a similar test score does not prove recovery if both legs have lost considerable capacity.",
-       "Running is a separate milestone, not the automatic next step because walking feels normal. We consider the allowed loading level, motion, swelling, measured strength and your response to suitable impact preparation before introducing running. When cleared, early running progress depends on the reaction during and after each exposure, not on meeting a fixed distance by a particular week.",
-       "Without reconstruction, your response to direction changes and any episodes of giving way guide whether training is advancing safely or whether the care team should reconsider the plan. After reconstruction, running and jumping may be introduced at different times and must respect surgical restrictions; neither is clearance for a full match."],
-      ["4. Move from controlled practice to sport demands",
-       "For a pivoting sport, the progression moves from planned drills toward reactive tasks only when the earlier work is tolerated. We review braking, landing, changes of direction, and how movement holds up with speed and fatigue. The sport matters: jogging in a straight line does not test the same skills as defending, changing direction with an opponent, or landing in traffic.",
-       "We also discuss your confidence. Being ready to do a planned test and being ready to trust the knee under game pressure are different. Useful information can come from the athlete, coach and rehabilitation team, alongside strength and movement testing. Passing one test or reaching week 12 does not clear a return to pivoting sport.",
-       "Modified training, full practice and competition are separate milestones. After surgery, the decision is coordinated with the surgeon and treating team; without surgery, recurrent instability or difficulty handling sport tasks may require specialist reassessment before progressing. No single number or calendar date guarantees a safe return."]
+      [
+        "1. Establish a baseline and protect the knee",
+        "Bring your injury date, any medical or imaging reports, your work and sport demands, and examples of when the knee gives way. We check swelling, motion, your ability to activate the quadriceps, how you walk and how comfortably you transfer weight. A knee that cannot straighten because it appears physically blocked needs medical attention, not someone pushing it harder.",
+        "Without surgery, the early goal is to restore manageable daily function and reduce episodes of instability. Temporarily changing a task, such as avoiding fast turns at work or using a handrail on stairs, can help while we establish a baseline. We document any buckling, not just the pain rating, because a painless giving-way episode can still matter.",
+        "After reconstruction, bring the operative note or discharge instructions if you have them. A meniscus repair, cartilage procedure or other associated injury can change weight-bearing, brace use and bending limits. Follow your surgical team’s wound and medication instructions. Rehabilitation works within these boundaries; a textbook exercise is not permission to exceed them."
+      ],
+      [
+        "2. Recover motion, walking and early strength",
+        "Once it is appropriate to load the knee, we work on the movements you need every day: getting up from a chair, using stairs and walking without constantly shifting off the affected side. Knee extension, quadriceps activation and the response to a gradual increase in activity are recorded over time. Comfort during a session is useful information, but the knee’s later swelling and next-day function matter too.",
+        "Without reconstruction, the plan can progress when the knee handles ordinary tasks more reliably. Repeated giving way, new locking or persistent swelling changes the plan and may call for medical reassessment instead of more demanding drills. If surgery is planned, preoperative rehabilitation may help improve movement and strength, within the limits advised by the treating team.",
+        "After reconstruction, approved exercise ranges and loads depend on your procedure, symptoms and restrictions. We communicate with the surgeon when milestones are not expected or when the written instructions are unclear. Do not try to match another patient’s knee-bend target, weight or workout after seeing it online."
+      ],
+      [
+        "3. Build capacity and assess readiness to run",
+        "When the knee tolerates daily loading, we can make strength work more specific to the demands ahead. We compare quadriceps and hamstring performance where suitable, and watch how you control a single-leg task, decelerate, and absorb load. We look at how both legs have changed: a similar test score does not prove recovery if both legs have lost considerable capacity.",
+        "Running is a separate milestone, not the automatic next step because walking feels normal. We consider the allowed loading level, motion, swelling, measured strength and your response to suitable impact preparation before introducing running. When cleared, early running progress depends on the reaction during and after each exposure, not on meeting a fixed distance by a particular week.",
+        "Without reconstruction, your response to direction changes and any episodes of giving way guide whether training is advancing safely or whether the care team should reconsider the plan. After reconstruction, running and jumping may be introduced at different times and must respect surgical restrictions; neither is clearance for a full match."
+      ],
+      [
+        "4. Move from controlled practice to sport demands",
+        "For a pivoting sport, the progression moves from planned drills toward reactive tasks only when the earlier work is tolerated. We review braking, landing, changes of direction, and how movement holds up with speed and fatigue. The sport matters: jogging in a straight line does not test the same skills as defending, changing direction with an opponent, or landing in traffic.",
+        "We also discuss your confidence. Being ready to do a planned test and being ready to trust the knee under game pressure are different. Useful information can come from the athlete, coach and rehabilitation team, alongside strength and movement testing. Passing one test or reaching week 12 does not clear a return to pivoting sport.",
+        "Modified training, full practice and competition are separate milestones. After surgery, the decision is coordinated with the surgeon and treating team; without surgery, recurrent instability or difficulty handling sport tasks may require specialist reassessment before progressing. No single number or calendar date guarantees a safe return."
+      ]
     ],
     "triage": [
-      ["Knee appears deformed, is locked, or you cannot move it or bear weight after an injury", "Seek urgent medical assessment. Do not force a stretch, attempt a hop test or wait for a routine physiotherapy visit."],
-      ["New calf pain and swelling after surgery or while relatively immobile", "Seek urgent medical assessment for possible clot. If chest pain, breathlessness or coughing blood occurs, call emergency services now; in Mexico, call 911."],
-      ["Fever with a red or hot knee, or new worsening wound redness or drainage after surgery", "Contact your surgical or medical team urgently. Seek emergency care if you are acutely unwell."],
-      ["Repeated giving way or swelling after ordinary activity, without emergency symptoms", "Pause higher-risk tasks and seek a timely clinical assessment. Track the task that triggered symptoms rather than repeating it to prove a point."]
+      [
+        "Knee appears deformed, is locked, or you cannot move it or bear weight after an injury",
+        "Seek urgent medical assessment. Do not force a stretch, attempt a hop test or wait for a routine physiotherapy visit."
+      ],
+      [
+        "New calf pain and swelling after surgery or while relatively immobile",
+        "Seek urgent medical assessment for possible clot. If chest pain, breathlessness or coughing blood occurs, call emergency services now; in Mexico, call 911."
+      ],
+      [
+        "Fever with a red or hot knee, or new worsening wound redness or drainage after surgery",
+        "Contact your surgical or medical team urgently. Seek emergency care if you are acutely unwell."
+      ],
+      [
+        "Repeated giving way or swelling after ordinary activity, without emergency symptoms",
+        "Pause higher-risk tasks and seek a timely clinical assessment. Track the task that triggered symptoms rather than repeating it to prove a point."
+      ]
     ],
     "milestones": [
-      ["Early weeks (often weeks 1–2)", "Review protection rules, swelling, movement baseline and safe walking or transfers as permitted. A repair may limit progress regardless of symptoms."],
-      ["Early-to-middle weeks (often weeks 3–6)", "Review knee extension, quadriceps activation and tolerance of everyday loading. Confirm how your knee reacts later that day and the next morning."],
-      ["Middle weeks (often weeks 7–12 and beyond)", "Build and measure strength and single-leg control. Consider readiness for a first graded running exposure only when qualified and permitted; week 12 is not sport clearance."],
-      ["Later months, with no preset finish date", "Recheck objective performance, confidence and sport-specific load. Progress through practice and competition only when criteria and the treating team support it."]
+      [
+        "Early weeks (often weeks 1–2)",
+        "Review protection rules, swelling, movement baseline and safe walking or transfers as permitted. A repair may limit progress regardless of symptoms."
+      ],
+      [
+        "Early-to-middle weeks (often weeks 3–6)",
+        "Review knee extension, quadriceps activation and tolerance of everyday loading. Confirm how your knee reacts later that day and the next morning."
+      ],
+      [
+        "Middle weeks (often weeks 7–12 and beyond)",
+        "Build and measure strength and single-leg control. Consider readiness for a first graded running exposure only when qualified and permitted; week 12 is not sport clearance."
+      ],
+      [
+        "Later months, with no preset finish date",
+        "Recheck objective performance, confidence and sport-specific load. Progress through practice and competition only when criteria and the treating team support it."
+      ]
     ],
     "plan": [
       "A useful assessment ends with the main objective for the next block, what you can practice safely and what would make us change the plan. A short log of activity, swelling and any buckling gives context that a single pain score misses. If you work on your feet or coach a team, bring details about time on your feet, stairs, carrying and sudden turns so the plan can address the actual tasks.",
       "If you are commuting from the United States, bring your written surgical instructions and agree in advance on who handles urgent issues and follow-up medical questions. Care is delivered in Tijuana. Confirm transport and parking before departure, and allow time for a variable border crossing. The first visit is $750 MXN for assessment and treatment in the same appointment."
     ],
     "faq": [
-      ["Does a pop or immediate swelling prove an ACL tear?", "No. Several structures can be involved, and a pop or swelling alone cannot identify the injury. Assessment puts the mechanism, symptoms and examination in context and helps decide if medical review or imaging is needed."],
-      ["Can I recover without ACL reconstruction?", "Some people are treated without reconstruction. Activity demands, associated injury and recurring instability influence the decision. If instability persists or you want to return to a demanding pivoting sport, rehabilitation and a specialist review can help you discuss options."],
-      ["What should I bring if I had surgery?", "Bring your surgical instructions, restrictions, operation date, and operative report if available. A repair performed during the same surgery may change what you are allowed to do even if the knee feels comfortable."],
-      ["Do I need an MRI before scheduling physiotherapy?", "Not everyone needs an MRI before assessment. If there is suspected locking, a major associated injury or the result would change management, a physician can advise whether imaging is appropriate. Urgent symptoms should be assessed before a routine visit."],
-      ["Why does next-day swelling matter?", "It can show that the knee did not tolerate the amount or type of activity, even if the effort felt fine at the time. Tell your clinician what changed, when swelling started and whether walking or motion was different afterward."],
-      ["Does week 12 mean I can train or play normally?", "No. Running, controlled drills, training with the team and competition are different steps. Time from injury or surgery is only one consideration; restrictions, strength, movement, response to load and confidence all matter."],
-      ["Can I book from San Diego, and how long is the drive?", "Yes, appointments take place in Zona Río, Tijuana. Timing varies with where you start, traffic and the border; we do not promise a drive time. Check your route and follow-up arrangements before traveling."],
-      ["What is included in the first visit and how do I book?", "The first visit is $750 MXN and includes assessment and treatment in the same appointment. You can ask for availability by WhatsApp at +52 663 487 5859; an inquiry is not a confirmed appointment."]
+      [
+        "Does a pop or immediate swelling prove an ACL tear?",
+        "No. Several structures can be involved, and a pop or swelling alone cannot identify the injury. Assessment puts the mechanism, symptoms and examination in context and helps decide if medical review or imaging is needed."
+      ],
+      [
+        "Can I recover without ACL reconstruction?",
+        "Some people are treated without reconstruction. Activity demands, associated injury and recurring instability influence the decision. If instability persists or you want to return to a demanding pivoting sport, rehabilitation and a specialist review can help you discuss options."
+      ],
+      [
+        "What should I bring if I had surgery?",
+        "Bring your surgical instructions, restrictions, operation date, and operative report if available. A repair performed during the same surgery may change what you are allowed to do even if the knee feels comfortable."
+      ],
+      [
+        "Do I need an MRI before scheduling physiotherapy?",
+        "Not everyone needs an MRI before assessment. If there is suspected locking, a major associated injury or the result would change management, a physician can advise whether imaging is appropriate. Urgent symptoms should be assessed before a routine visit."
+      ],
+      [
+        "Why does next-day swelling matter?",
+        "It can show that the knee did not tolerate the amount or type of activity, even if the effort felt fine at the time. Tell your clinician what changed, when swelling started and whether walking or motion was different afterward."
+      ],
+      [
+        "Does week 12 mean I can train or play normally?",
+        "No. Running, controlled drills, training with the team and competition are different steps. Time from injury or surgery is only one consideration; restrictions, strength, movement, response to load and confidence all matter."
+      ],
+      [
+        "Who will I see and what is included in the first appointment?",
+        "Leonardo Machado provides the one-to-one assessment. The first appointment costs $750 MXN and includes assessment and treatment in the same visit when treatment is appropriate. The visit takes place at the Zona Río clinic in Tijuana."
+      ],
+      [
+        "What should I know about the crossing, parking, and payment?",
+        "Use José María Velasco 2632, Zona Urbana Río Tijuana as your destination. Check your current route and the border crossing separately; travel time varies. Street parking is subject to availability. The clinic takes MXN cash and SPEI transfers; confirm the details when booking."
+      ]
     ],
     "sources": [
-      ["Aspetar clinical practice guideline: rehabilitation after ACL reconstruction", "https://www.aspetar.com/en/professionals/aspetar-clinical-guidelines/recommendations-on-rehabilitation-after-aclr"],
-      ["NHS: when knee pain requires urgent assessment", "https://www.nhs.uk/symptoms/knee-pain/"],
-      ["NHS: deep vein thrombosis and emergency symptoms", "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/"]
+      [
+        "Aspetar clinical practice guideline: rehabilitation after ACL reconstruction",
+        "https://www.aspetar.com/en/professionals/aspetar-clinical-guidelines/recommendations-on-rehabilitation-after-aclr"
+      ],
+      [
+        "NHS: when knee pain requires urgent assessment",
+        "https://www.nhs.uk/symptoms/knee-pain/"
+      ],
+      [
+        "NHS: deep vein thrombosis and emergency symptoms",
+        "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/"
+      ]
     ]
   },
   "es": {
@@ -60,54 +125,118 @@
       "Una vez establecido el diagnóstico, la rehabilitación puede hacerse sin reconstrucción o como parte de un proceso antes y después de la cirugía. Ambas rutas usan ejercicio progresivo, pero no son el mismo programa. Después de operarte, las indicaciones de tu cirujano y el procedimiento que te hicieron tienen prioridad sobre cualquier guía general. Aquí te explicamos qué se valora y cómo se siguen los cambios; no es una rutina ni una autorización para competir."
     ],
     "stages": [
-      ["1. Conocer el punto de partida y proteger la rodilla",
-       "Trae la fecha de la lesión, los reportes que tengas y ejemplos concretos de las actividades donde la rodilla te falla. Valoramos la inflamación, la movilidad, la activación del cuádriceps, la marcha y qué tan cómodo es cargar peso. Si parece haber un bloqueo físico que no te deja estirarla, hace falta revisión médica; no conviene forzar el movimiento para intentar soltarla.",
-       "Sin reconstrucción, al inicio buscamos que recuperes tareas cotidianas con más control y menos episodios de inestabilidad. A veces conviene modificar temporalmente lo que haces en el trabajo, evitar giros rápidos o usar el pasamanos en las escaleras mientras se establece un punto de partida. Importa saber si la rodilla se venció, aunque no te haya dolido en ese momento.",
-       "Después de una reconstrucción, trae el informe de la operación o las indicaciones de alta. Una reparación del menisco, un procedimiento en el cartílago u otra lesión asociada pueden cambiar cuánto peso puedes apoyar, cuándo usar rodillera y cuánto doblar la rodilla. Sigue las indicaciones de tu equipo sobre la herida y los medicamentos. Un ejercicio que viste en otra rutina no cambia esas restricciones."],
-      ["2. Recuperar movilidad, marcha y fuerza inicial",
-       "Cuando ya se permite la carga, se trabaja sobre lo que necesitas en el día a día: levantarte de una silla, usar escaleras y caminar sin descargar constantemente la pierna afectada. Vamos siguiendo la extensión de rodilla, la activación del cuádriceps y cómo respondes a un aumento gradual de actividad. Además de lo que sientes durante la sesión, importa saber si al día siguiente amaneces con más hinchazón, rigidez o dificultad para caminar.",
-       "Sin reconstrucción, podemos avanzar cuando la rodilla resuelve las actividades normales con más seguridad. Si sigue fallando, aparece un bloqueo nuevo o la inflamación no cede, puede ser necesario revisar el diagnóstico o regresar con el médico en vez de insistir con ejercicios más exigentes. Si está programada una cirugía, en algunos casos la rehabilitación previa ayuda a llegar con mejor movilidad y fuerza, según lo que indique tu equipo.",
-       "Después de la cirugía, el rango permitido y la resistencia se eligen con base en el procedimiento, los síntomas y las restricciones vigentes. Si las instrucciones no son claras o los cambios no coinciden con lo esperado, se consulta al cirujano. No uses las repeticiones, el peso o el grado de flexión de otra persona como referencia obligatoria."],
-      ["3. Ganar capacidad y valorar si ya puedes empezar a correr",
-       "Cuando la rodilla tolera mejor las actividades cotidianas, el trabajo de fuerza se acerca a las exigencias de lo que quieres retomar. Según el caso, medimos cómo están el cuádriceps y los músculos de atrás del muslo y observamos tareas a una pierna, el frenado y el control al recibir carga. Revisamos las dos piernas: una diferencia pequeña no asegura recuperación si ambas perdieron fuerza durante la pausa.",
-       "Trotar es una meta aparte. Que ya camines bien no significa que estés listo para absorber impactos repetidos. Antes de empezar revisamos qué cargas están permitidas, cuánto se mueve la rodilla, si se inflama, la fuerza medida y cómo responde a tareas preparatorias. Cuando se autoriza una primera exposición gradual, el avance depende de la respuesta durante el esfuerzo y al día siguiente, no de completar kilómetros a una fecha fija.",
-       "Sin reconstrucción, los episodios de inestabilidad y la respuesta al cambiar de dirección ayudan a decidir si conviene progresar o revisar el plan con el equipo médico. Después de la operación, trotar y saltar pueden introducirse en momentos distintos y respetando tus restricciones. Poder hacer uno de los dos no equivale a estar listo para un partido."],
-      ["4. Pasar de ejercicios controlados a las exigencias del deporte",
-       "Para deportes con giros, el trabajo puede avanzar de movimientos previstos a situaciones de reacción solo cuando toleras lo anterior. Revisamos el frenado, los aterrizajes, los cambios de dirección y qué pasa con el movimiento al subir la velocidad o aparecer la fatiga. No es lo mismo correr derecho que girar para marcar a un rival o aterrizar dentro de una jugada.",
-       "La confianza también se revisa. Sentirte seguro en una prueba que ya conoces no es lo mismo que confiar en la rodilla durante una jugada inesperada. Tu experiencia, lo que observa el equipo de rehabilitación y, cuando corresponda, lo que nota el entrenador complementan las mediciones de fuerza y movimiento. Pasar una prueba o llegar a la semana 12 no autoriza volver a un deporte con giros.",
-       "Un entrenamiento modificado, la práctica completa y la competencia son metas diferentes. Si hubo cirugía, el regreso se acuerda con el equipo tratante y el cirujano. Sin cirugía, una rodilla que sigue fallando o no tolera tareas del deporte puede necesitar otra valoración especializada. Ninguna puntuación ni fecha por sí sola garantiza el regreso."
+      [
+        "1. Conocer el punto de partida y proteger la rodilla",
+        "Trae la fecha de la lesión, los reportes que tengas y ejemplos concretos de las actividades donde la rodilla te falla. Valoramos la inflamación, la movilidad, la activación del cuádriceps, la marcha y qué tan cómodo es cargar peso. Si parece haber un bloqueo físico que no te deja estirarla, hace falta revisión médica; no conviene forzar el movimiento para intentar soltarla.",
+        "Sin reconstrucción, al inicio buscamos que recuperes tareas cotidianas con más control y menos episodios de inestabilidad. A veces conviene modificar temporalmente lo que haces en el trabajo, evitar giros rápidos o usar el pasamanos en las escaleras mientras se establece un punto de partida. Importa saber si la rodilla se venció, aunque no te haya dolido en ese momento.",
+        "Después de una reconstrucción, trae el informe de la operación o las indicaciones de alta. Una reparación del menisco, un procedimiento en el cartílago u otra lesión asociada pueden cambiar cuánto peso puedes apoyar, cuándo usar rodillera y cuánto doblar la rodilla. Sigue las indicaciones de tu equipo sobre la herida y los medicamentos. Un ejercicio que viste en otra rutina no cambia esas restricciones."
+      ],
+      [
+        "2. Recuperar movilidad, marcha y fuerza inicial",
+        "Cuando ya se permite la carga, se trabaja sobre lo que necesitas en el día a día: levantarte de una silla, usar escaleras y caminar sin descargar constantemente la pierna afectada. Vamos siguiendo la extensión de rodilla, la activación del cuádriceps y cómo respondes a un aumento gradual de actividad. Además de lo que sientes durante la sesión, importa saber si al día siguiente amaneces con más hinchazón, rigidez o dificultad para caminar.",
+        "Sin reconstrucción, podemos avanzar cuando la rodilla resuelve las actividades normales con más seguridad. Si sigue fallando, aparece un bloqueo nuevo o la inflamación no cede, puede ser necesario revisar el diagnóstico o regresar con el médico en vez de insistir con ejercicios más exigentes. Si está programada una cirugía, en algunos casos la rehabilitación previa ayuda a llegar con mejor movilidad y fuerza, según lo que indique tu equipo.",
+        "Después de la cirugía, el rango permitido y la resistencia se eligen con base en el procedimiento, los síntomas y las restricciones vigentes. Si las instrucciones no son claras o los cambios no coinciden con lo esperado, se consulta al cirujano. No uses las repeticiones, el peso o el grado de flexión de otra persona como referencia obligatoria."
+      ],
+      [
+        "3. Ganar capacidad y valorar si ya puedes empezar a correr",
+        "Cuando la rodilla tolera mejor las actividades cotidianas, el trabajo de fuerza se acerca a las exigencias de lo que quieres retomar. Según el caso, medimos cómo están el cuádriceps y los músculos de atrás del muslo y observamos tareas a una pierna, el frenado y el control al recibir carga. Revisamos las dos piernas: una diferencia pequeña no asegura recuperación si ambas perdieron fuerza durante la pausa.",
+        "Trotar es una meta aparte. Que ya camines bien no significa que estés listo para absorber impactos repetidos. Antes de empezar revisamos qué cargas están permitidas, cuánto se mueve la rodilla, si se inflama, la fuerza medida y cómo responde a tareas preparatorias. Cuando se autoriza una primera exposición gradual, el avance depende de la respuesta durante el esfuerzo y al día siguiente, no de completar kilómetros a una fecha fija.",
+        "Sin reconstrucción, los episodios de inestabilidad y la respuesta al cambiar de dirección ayudan a decidir si conviene progresar o revisar el plan con el equipo médico. Después de la operación, trotar y saltar pueden introducirse en momentos distintos y respetando tus restricciones. Poder hacer uno de los dos no equivale a estar listo para un partido."
+      ],
+      [
+        "4. Pasar de ejercicios controlados a las exigencias del deporte",
+        "Para deportes con giros, el trabajo puede avanzar de movimientos previstos a situaciones de reacción solo cuando toleras lo anterior. Revisamos el frenado, los aterrizajes, los cambios de dirección y qué pasa con el movimiento al subir la velocidad o aparecer la fatiga. No es lo mismo correr derecho que girar para marcar a un rival o aterrizar dentro de una jugada.",
+        "La confianza también se revisa. Sentirte seguro en una prueba que ya conoces no es lo mismo que confiar en la rodilla durante una jugada inesperada. Tu experiencia, lo que observa el equipo de rehabilitación y, cuando corresponda, lo que nota el entrenador complementan las mediciones de fuerza y movimiento. Pasar una prueba o llegar a la semana 12 no autoriza volver a un deporte con giros.",
+        "Un entrenamiento modificado, la práctica completa y la competencia son metas diferentes. Si hubo cirugía, el regreso se acuerda con el equipo tratante y el cirujano. Sin cirugía, una rodilla que sigue fallando o no tolera tareas del deporte puede necesitar otra valoración especializada. Ninguna puntuación ni fecha por sí sola garantiza el regreso."
       ]
     ],
     "triage": [
-      ["Rodilla deformada, bloqueada, o imposibilidad de moverla o apoyar el peso después de una lesión", "Busca valoración médica urgente. No fuerces un estiramiento, no hagas pruebas de salto y no esperes a una cita de fisioterapia de rutina."],
-      ["Dolor e hinchazón nuevos en la pantorrilla después de una cirugía o durante un periodo de poca movilidad", "Busca valoración médica urgente por un posible coágulo. Si tienes falta de aire, dolor en el pecho o tos con sangre, llama a emergencias de inmediato; en México, al 911."],
-      ["Fiebre con rodilla roja o caliente, o enrojecimiento o secreción de la herida que empeoran después de cirugía", "Contacta al equipo quirúrgico o médico con urgencia. Si tu estado general empeora mucho, acude a urgencias."],
-      ["La rodilla se vence repetidamente o se hincha con tus actividades normales, sin señales de urgencia", "Haz una pausa en las tareas de mayor riesgo y pide valoración oportuna. Anota qué pasó; no repitas la maniobra para tratar de demostrarlo."]
+      [
+        "Rodilla deformada, bloqueada, o imposibilidad de moverla o apoyar el peso después de una lesión",
+        "Busca valoración médica urgente. No fuerces un estiramiento, no hagas pruebas de salto y no esperes a una cita de fisioterapia de rutina."
+      ],
+      [
+        "Dolor e hinchazón nuevos en la pantorrilla después de una cirugía o durante un periodo de poca movilidad",
+        "Busca valoración médica urgente por un posible coágulo. Si tienes falta de aire, dolor en el pecho o tos con sangre, llama a emergencias de inmediato; en México, al 911."
+      ],
+      [
+        "Fiebre con rodilla roja o caliente, o enrojecimiento o secreción de la herida que empeoran después de cirugía",
+        "Contacta al equipo quirúrgico o médico con urgencia. Si tu estado general empeora mucho, acude a urgencias."
+      ],
+      [
+        "La rodilla se vence repetidamente o se hincha con tus actividades normales, sin señales de urgencia",
+        "Haz una pausa en las tareas de mayor riesgo y pide valoración oportuna. Anota qué pasó; no repitas la maniobra para tratar de demostrarlo."
+      ]
     ],
     "milestones": [
-      ["Primeras semanas (con frecuencia semanas 1–2)", "Se revisan restricciones, hinchazón, movilidad inicial y apoyo o traslados seguros, según lo permitido. Una reparación puede limitar el avance aunque no duela."],
-      ["Etapa inicial a intermedia (con frecuencia semanas 3–6)", "Se revisan la extensión, la activación del cuádriceps y la tolerancia a las tareas cotidianas. Importa cómo responde la rodilla ese día y al levantarte al siguiente."],
-      ["Etapa intermedia (con frecuencia semanas 7–12 y después)", "Se desarrolla y mide fuerza y control a una pierna. Solo si es adecuado y está permitido se valora iniciar carrera gradual. La semana 12 no es una autorización deportiva."],
-      ["Meses posteriores, sin una fecha fija de alta", "Se revisan el desempeño, la confianza y la tolerancia a cargas del deporte. Se progresa hacia práctica y competencia si se cumplen criterios y el equipo tratante lo aprueba."]
+      [
+        "Primeras semanas (con frecuencia semanas 1–2)",
+        "Se revisan restricciones, hinchazón, movilidad inicial y apoyo o traslados seguros, según lo permitido. Una reparación puede limitar el avance aunque no duela."
+      ],
+      [
+        "Etapa inicial a intermedia (con frecuencia semanas 3–6)",
+        "Se revisan la extensión, la activación del cuádriceps y la tolerancia a las tareas cotidianas. Importa cómo responde la rodilla ese día y al levantarte al siguiente."
+      ],
+      [
+        "Etapa intermedia (con frecuencia semanas 7–12 y después)",
+        "Se desarrolla y mide fuerza y control a una pierna. Solo si es adecuado y está permitido se valora iniciar carrera gradual. La semana 12 no es una autorización deportiva."
+      ],
+      [
+        "Meses posteriores, sin una fecha fija de alta",
+        "Se revisan el desempeño, la confianza y la tolerancia a cargas del deporte. Se progresa hacia práctica y competencia si se cumplen criterios y el equipo tratante lo aprueba."
+      ]
     ],
     "plan": [
       "Una valoración útil termina con un objetivo para el siguiente bloque, qué puedes practicar con seguridad y qué datos harían cambiar el plan. Puedes llevar un registro breve de lo que hiciste, si se hinchó la rodilla y si hubo algún episodio en que se venció. Si trabajas de pie o entrenas un equipo, platícanos cuántas horas pasas de pie, qué cargas, cuántas escaleras usas y cuándo necesitas girar rápido. El programa debe responder a esas tareas reales.",
       "Si vienes desde Estados Unidos, trae tus indicaciones por escrito y acuerda con anticipación quién atenderá dudas médicas o urgencias después de la consulta. La atención se realiza en Tijuana. Confirma tu ruta y las opciones de estacionamiento antes de salir, y deja margen para los tiempos variables del cruce. La primera cita cuesta $750 MXN e incluye valoración y tratamiento en la misma visita."
     ],
     "faq": [
-      ["¿El chasquido o la hinchazón inmediata demuestran que me rompí el LCA?", "No. Puede haber distintas estructuras involucradas, y el sonido o la hinchazón por sí solos no identifican la lesión. La valoración toma en cuenta cómo pasó, tus síntomas y la exploración, y ayuda a decidir si necesitas revisión médica o estudios."],
-      ["¿Me puedo recuperar sin reconstrucción del LCA?", "Algunas personas siguen tratamiento sin reconstrucción. Depende de sus actividades, las lesiones asociadas y si la rodilla continúa fallando. Si hay inestabilidad frecuente o quieres retomar un deporte con giros exigentes, la rehabilitación y una revisión especializada ayudan a decidir cómo seguir."],
-      ["¿Qué llevo si ya me operaron?", "Trae las indicaciones, las restricciones, la fecha y el informe de la operación si lo tienes. Una reparación adicional que te hicieron el mismo día puede cambiar lo permitido, aunque sientas la rodilla cómoda."],
-      ["¿Necesito una resonancia antes de agendar?", "No todas las personas necesitan resonancia antes de la primera valoración. Si hay sospecha de bloqueo o lesión asociada importante, o el resultado cambiaría el manejo, un médico puede orientarte sobre el estudio. Atiende las señales de urgencia antes de una cita rutinaria."],
-      ["¿Por qué importa la hinchazón del día siguiente?", "Puede indicar que la rodilla no toleró el volumen o el tipo de actividad, aunque durante el ejercicio no hubiera molestias relevantes. Anota qué cambió, a qué hora empezó y si notaste diferencias en la marcha o la movilidad."],
-      ["¿En la semana 12 puedo entrenar normal o competir?", "No automáticamente. Trotar, practicar ejercicios controlados, entrenar con el equipo y competir son etapas diferentes. El tiempo es un dato, no un permiso: también cuentan las restricciones, la fuerza, el movimiento, la respuesta a la carga y la confianza."],
-      ["¿Puedo ir desde San Diego y cuánto tarda el trayecto?", "Sí, la consulta es presencial en Zona Río, Tijuana. El tiempo depende del punto de partida, del tráfico y del cruce; no prometemos un tiempo de traslado. Revisa tu ruta y cómo darás seguimiento antes de viajar."],
-      ["¿Qué incluye la primera visita y cómo agendo?", "Incluye valoración y tratamiento en la misma cita por $750 MXN. Puedes preguntar por disponibilidad por WhatsApp al +52 663 487 5859. La cita queda confirmada cuando acordamos el horario contigo."]
+      [
+        "¿El chasquido o la hinchazón inmediata demuestran que me rompí el LCA?",
+        "No. Puede haber distintas estructuras involucradas, y el sonido o la hinchazón por sí solos no identifican la lesión. La valoración toma en cuenta cómo pasó, tus síntomas y la exploración, y ayuda a decidir si necesitas revisión médica o estudios."
+      ],
+      [
+        "¿Me puedo recuperar sin reconstrucción del LCA?",
+        "Algunas personas siguen tratamiento sin reconstrucción. Depende de sus actividades, las lesiones asociadas y si la rodilla continúa fallando. Si hay inestabilidad frecuente o quieres retomar un deporte con giros exigentes, la rehabilitación y una revisión especializada ayudan a decidir cómo seguir."
+      ],
+      [
+        "¿Qué llevo si ya me operaron?",
+        "Trae las indicaciones, las restricciones, la fecha y el informe de la operación si lo tienes. Una reparación adicional que te hicieron el mismo día puede cambiar lo permitido, aunque sientas la rodilla cómoda."
+      ],
+      [
+        "¿Necesito una resonancia antes de agendar?",
+        "No todas las personas necesitan resonancia antes de la primera valoración. Si hay sospecha de bloqueo o lesión asociada importante, o el resultado cambiaría el manejo, un médico puede orientarte sobre el estudio. Atiende las señales de urgencia antes de una cita rutinaria."
+      ],
+      [
+        "¿Por qué importa la hinchazón del día siguiente?",
+        "Puede indicar que la rodilla no toleró el volumen o el tipo de actividad, aunque durante el ejercicio no hubiera molestias relevantes. Anota qué cambió, a qué hora empezó y si notaste diferencias en la marcha o la movilidad."
+      ],
+      [
+        "¿En la semana 12 puedo entrenar normal o competir?",
+        "No automáticamente. Trotar, practicar ejercicios controlados, entrenar con el equipo y competir son etapas diferentes. El tiempo es un dato, no un permiso: también cuentan las restricciones, la fuerza, el movimiento, la respuesta a la carga y la confianza."
+      ],
+      [
+        "¿Quién me atiende y qué incluye la primera visita?",
+        "Leonardo Machado realiza la valoración individual. La primera visita cuesta $750 MXN e incluye valoración y tratamiento en la misma cita, si es apropiado tratarte ahí. La visita se realiza en la clínica de Zona Río, Tijuana."
+      ],
+      [
+        "¿Cómo planeo el cruce, el estacionamiento y el pago?",
+        "Usa el domicilio en José María Velasco 2632, Zona Urbana Río Tijuana. Si cruzas desde Estados Unidos, revisa tu ruta y el cruce por separado; el tiempo varía. Hay estacionamiento en la calle sujeto a disponibilidad. La clínica recibe efectivo en MXN y transferencias SPEI; confirma los datos al agendar."
+      ]
     ],
     "sources": [
-      ["Aspetar: guía clínica de rehabilitación tras la reconstrucción del LCA", "https://www.aspetar.com/en/professionals/aspetar-clinical-guidelines/recommendations-on-rehabilitation-after-aclr"],
-      ["NHS: cuándo buscar atención urgente por dolor de rodilla (inglés)", "https://www.nhs.uk/symptoms/knee-pain/"],
-      ["NHS: trombosis venosa profunda y síntomas de emergencia (inglés)", "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/"]
+      [
+        "Aspetar: guía clínica de rehabilitación tras la reconstrucción del LCA",
+        "https://www.aspetar.com/en/professionals/aspetar-clinical-guidelines/recommendations-on-rehabilitation-after-aclr"
+      ],
+      [
+        "NHS: cuándo buscar atención urgente por dolor de rodilla (inglés)",
+        "https://www.nhs.uk/symptoms/knee-pain/"
+      ],
+      [
+        "NHS: trombosis venosa profunda y síntomas de emergencia (inglés)",
+        "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/"
+      ]
     ]
   }
 }
