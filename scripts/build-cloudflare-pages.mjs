@@ -1,3 +1,4 @@
+import { renderClinicalDepth } from "./render-clinical-depth.mjs";
 import { wireSiteNavigation } from "./site-link-graph.mjs";
 import { buildVisitOrigins } from "./build-visit-origins.mjs";
 import { buildPublicEntityIndex } from './public-entity-index.mjs';
@@ -134,6 +135,8 @@ for (const directory of directories) {
 }
 
 await buildContent(dist);
+const clinicalWordCounts = await renderClinicalDepth(dist);
+console.log(`Verified ${Object.keys(clinicalWordCounts).length} in-depth clinical and border guides`);
 await buildClusters(dist);
 await buildVisitOrigins(dist);
 await wireSiteNavigation(dist);
