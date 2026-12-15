@@ -7,6 +7,7 @@
   try { url = new URL(panel.dataset.mapUrl); } catch { return; }
   if (url.origin !== 'https://www.google.com' || url.pathname !== '/maps/embed') return;
   button.hidden = false;
+  button.style.removeProperty("display");
   button.addEventListener('click', () => {
     const frame = document.createElement('iframe');
     frame.title = panel.dataset.mapTitle;
