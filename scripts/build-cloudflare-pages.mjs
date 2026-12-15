@@ -1,3 +1,4 @@
+import { wireSiteNavigation } from "./site-link-graph.mjs";
 import { buildVisitOrigins } from "./build-visit-origins.mjs";
 import { buildClusters } from "./build-cluster-guides.mjs";
 import { completePublicGuideIndex } from "./sitemap-guide-index.mjs";
@@ -134,6 +135,7 @@ for (const directory of directories) {
 await buildContent(dist);
 await buildClusters(dist);
 await buildVisitOrigins(dist);
+await wireSiteNavigation(dist);
 const clinicGraphs = await enrichClinicGraphs(dist);
 console.log(`Verified clinic entity applied to ${clinicGraphs} JSON-LD nodes`);
 
