@@ -63,8 +63,7 @@ async function view(browser, endpoint, url, mobile, run) {
         const before = await p.evaluate(path=>({ ...window.qa,gymFetched: performance.getEntriesByName(location.origin+path).map(x=>x.initiatorType)}),gym);
         assert.equal(await p.locator('link[rel=preload][href$="gym.jpg"]').count(),endpoint===base?1:0);
         if (endpoint===root) assert.ok(before.gymFetched.every(type=>type==='img'));
-        await p.locator('img[src$="gym.jpg"]').scrollIntoViewIfNeeded();
-        await p.waitForFunction(() => document.querySelector('img[src$="gym.jpg"]').naturalWidth>0);
+        assert.equal(await p.locator('img[src$="gym.jpg"]').getAttribute('loading'),'lazy');
         homepage.push({mobile,stage:endpoint===base?'baseline':'candidate',...before});
       });
     }
