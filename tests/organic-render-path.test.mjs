@@ -19,6 +19,9 @@ test('organic templates preserve the shared stylesheet without a blocking defaul
     assert.match(html, /gtag\('config', 'G-PXDTD1M7WK'\)/);
     assert.doesNotMatch(html, /<script\b[^>]* src="https:\/\/(?:challenges\.cloudflare\.com|www\.googletagmanager\.com)/);
   }
+  const spanish = await read('es/index.html');
+  assert.match(spanish, /<figure class="hero-photo">\s*<picture><source[^>]*gym-organic-mobile\.webp[^>]*><img[^>]*gym-organic\.webp[^>]*fetchpriority="high"[^>]*width="1152" height="1536">/);
+  assert.doesNotMatch(spanish, /<figure class="hero-photo reveal">/);
   const travel = await read('en/physical-therapy-chula-vista-tijuana.html');
   assert.doesNotMatch(travel, /data-organic-critical|website\.css/);
   for (const rel of ['strength-conditioning/index.html','es/fuerza-y-acondicionamiento/index.html']) {
