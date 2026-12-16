@@ -39,5 +39,5 @@ with sync_playwright() as p:
     }).filter(Boolean).join('\n');
     return walk(sheet.cssRules);
   }''',[css,found])
-  (root/'release/organic-critical'/f'{name}.css').write_text(output.replace('url("./','url("/static/')+'\n')
+  (root/'release/organic-critical'/f'{name}.css').write_text('\n'.join(line.rstrip() for line in output.replace('url("./','url("/static/').splitlines())+'\n')
  b.close()

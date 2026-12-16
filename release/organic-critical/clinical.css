@@ -10,31 +10,31 @@ h1 { font-size: clamp(46px, 9.2vw, 122px); max-width: 11ch; }
 @media (min-width: 981px) and (max-width: 1440px) {h1 { font-size: clamp(46px, 5.6vw, 74px); max-width: 16ch; }}
 h2 { font-size: clamp(34px, 5.4vw, 64px); }
 p { font-family: var(--font-body); color: var(--text-2); line-height: 1.7; text-wrap: pretty; }
-@keyframes hero-enter { 
+@keyframes hero-enter {
   100% { opacity: 1; transform: none; }
 }
-@keyframes headline-wipe { 
+@keyframes headline-wipe {
   100% { clip-path: inset(0px 0px 0%); }
 }
 @media (prefers-reduced-motion: reduce) {html { scroll-behavior: auto; }}
-@keyframes hero-breathe { 
+@keyframes hero-breathe {
   0% { scale: 1; }
   100% { scale: 1.07; }
 }
-@keyframes pchat-enter { 
+@keyframes pchat-enter {
   0% { opacity: 0; transform: translateY(14px); }
   100% { opacity: 1; transform: none; }
 }
 :root { --ease-fast: cubic-bezier(0.2, 0.8, 0.2, 1); --card-shadow-hover: 0 22px 48px rgba(0, 0, 0, 0.42), 0 6px 18px rgba(255, 138, 0, 0.08); }
-@keyframes hero-glow-shift { 
+@keyframes hero-glow-shift {
   0% { filter: saturate(0.96); transform: translate3d(0px, 0px, 0px); }
   100% { filter: saturate(1.06); transform: translate3d(0px, -6px, 0px); }
 }
-@keyframes headline-reveal { 
+@keyframes headline-reveal {
   0% { opacity: 0; transform: translateY(28px); clip-path: inset(0px 0px 100%); }
   100% { opacity: 1; transform: none; clip-path: inset(0px 0px 0%); }
 }
-@keyframes scroll-line-pulse { 
+@keyframes scroll-line-pulse {
   0% { transform: translateY(-24px); opacity: 0; }
   18% { opacity: 1; }
   78% { opacity: 1; }
