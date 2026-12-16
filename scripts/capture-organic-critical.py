@@ -3,21 +3,23 @@
 # Run after npm run build from the repository root, with Playwright and Chrome installed.
 from pathlib import Path
 from playwright.sync_api import sync_playwright
-import re
+import re, sys
 root=Path.cwd()
 css=(root/'static/website.css').read_text()
 with sync_playwright() as p:
  b=p.chromium.launch(executable_path='/usr/bin/google-chrome',headless=True)
  page=b.new_page()
  page.route('**/*',lambda r:r.abort())
- for name,paths in [('home',['index.html','es/index.html']),('clinical',['en/acl-knee-rehab-tijuana.html','es/tratamiento-ciatica-espalda-baja-tijuana.html'])]:
+ groups = [('home',['index.html','es/index.html']),('clinical',['en/acl-knee-rehab-tijuana.html','es/tratamiento-ciatica-espalda-baja-tijuana.html']),('pricing',['es/precio-fisioterapia-tijuana.html'])]
+ for name,paths in groups:
+  if len(sys.argv) > 1 and name not in sys.argv[1:]: continue
   found=[]
   for path in paths:
    source=(root/'dist'/path).read_text()
    page.set_content(re.sub(r'<script\b[^>]*>.*?</script>','',source,flags=re.S|re.I),wait_until='domcontentloaded')
-   found.append(page.evaluate(r'''css=>{
+   found.append(page.evaluate(r'''([css,name])=>{
      const sheet=new CSSStyleSheet();sheet.replaceSync(css);
-     const include=[document.documentElement,...document.querySelectorAll('body, .site-shell, main, .topbar, .topbar *, .hero, .hero *, .skip-link, .skip-to-content, .sticky-whatsapp, .pp-top, .pp-top *, .pp-intro, .pp-intro *, .pp-phase main > section:nth-child(2), .pp-phase main > section:nth-child(2) *')];
+     const include=[document.documentElement,...document.querySelectorAll('body, .site-shell, main, .topbar, .topbar *, .hero, .hero *, .skip-link, .skip-to-content, .sticky-whatsapp, .pp-top, .pp-top *, .pp-intro, .pp-intro *, .pp-phase main > section:nth-child(2), .pp-phase main > section:nth-child(2) *' + (name === 'pricing' ? ', .page-hero, .page-hero *, .page-hero + section, .page-hero + section *' : ''))];
      const matches=s=>{
        s=s.replace(/::[\w-]+(?:\([^)]*\))?/g,'').replace(/:(?:focus-visible|focus-within|focus|hover|active|visited|link|checked|target)\b/g,'');
        try{return include.some(el=>el.matches(s));}catch{return false;}
@@ -29,7 +31,7 @@ with sync_playwright() as p:
         return r instanceof CSSKeyframesRule ? [id] : [];
      });
      return walk(sheet.cssRules);
-   }''',css))
+   }''',[css,name]))
   output=page.evaluate(r'''([css,ids])=>{
     const keep=new Set(ids.flat());const sheet=new CSSStyleSheet();sheet.replaceSync(css);
     const walk=(rules,prefix='')=>Array.from(rules).map((r,i)=>{

@@ -77,6 +77,8 @@ export async function optimizeOrganicRenderPath(dist) {
       await writeFile(file, await adapt(html, 'clinical'));
     }
   }
+  const pricing = path.join(dist, 'es/precio-fisioterapia-tijuana.html');
+  await writeFile(pricing, await adapt(await readFile(pricing, 'utf8'), 'pricing'));
   for (const rel of ['index.html','es/index.html']) {
     const file = path.join(dist, rel);
     await writeFile(file, await adapt(await readFile(file, 'utf8'), 'home'));
