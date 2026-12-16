@@ -1,10 +1,12 @@
 import { readdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
+import { gzipSync } from 'node:zlib';
 
 // Only the two canonical homepages and condition documents use this optimization.
 // The /en/ alias redirects to /. Travel guides already have inline template styles.
 const fonts = `@font-face{font-family:Montserrat;src:url("/static/clinical-fonts/montserrat-latin.woff2") format("woff2");font-weight:100 900;font-display:optional}@font-face{font-family:Manrope;src:url("/static/clinical-fonts/manrope-latin.woff2") format("woff2");font-weight:200 800;font-display:optional}`;
 const stableHero = `#hero.hero .hero-photo>picture{display:contents}#hero.hero::after{background-image:url("/static/images/v3/gym-organic.webp")} #hero.hero .hero-reveal,#hero.hero .h1-line{opacity:1;transform:none;animation:none;clip-path:none}@media(max-width:640px){#hero.hero::after{background-image:url("/static/images/v3/gym-organic-mobile.webp")}}`;
+const spanishBackdrop = `@media(max-width:640px){#hero.hero:not(.organic-photo-loaded)::after{background-image:none}}`;
 const startup = `<script>
 (() => {
   let initialized = false;
@@ -42,14 +44,17 @@ const prioritizeSpanishPhoto = (href) => `<script>
     link.rel = 'stylesheet';
     link.href = ${JSON.stringify(href)};
     document.head.append(link);
-    document.removeEventListener('load', photoReady, true);
-    document.removeEventListener('error', photoReady, true);
     for (const event of ['pointerdown','focusin','wheel','touchmove']) {
       document.removeEventListener(event, enhance, true);
     }
   };
   function photoReady(event) {
-    if (event.target.matches?.('#hero .hero-photo img')) enhance();
+    if (event.target.matches?.('#hero .hero-photo img')) {
+      event.target.closest('#hero').classList.add('organic-photo-loaded');
+      document.removeEventListener('load', photoReady, true);
+      document.removeEventListener('error', photoReady, true);
+      enhance();
+    }
   }
   document.addEventListener('load', photoReady, true);
   document.addEventListener('error', photoReady, true);
@@ -59,7 +64,7 @@ const prioritizeSpanishPhoto = (href) => `<script>
   window.addEventListener('load', enhance, {once:true});
 })();
 </script>`;
-const spanishPreload = `<link rel="preload" as="image" href="/static/images/v3/gym-organic-mobile.webp" type="image/webp" media="(max-width: 640px)" fetchpriority="high"><link rel="preload" as="image" href="/static/images/v3/gym-organic.webp" type="image/webp" media="(min-width: 641px)" fetchpriority="high">`;
+const spanishPreload = `<link rel="preload" as="image" href="/static/images/v3/gym-organic.webp" type="image/webp" media="(min-width: 641px)" fetchpriority="high">`;
 export async function optimizeOrganicRenderPath(dist) {
   for (const lang of ['en', 'es']) {
     const directory = path.join(dist, lang);
@@ -82,6 +87,10 @@ async function adapt(html, template) {
   if (!shared.test(html)) throw new Error(`Missing expected stylesheet: ${template}`);
   const critical = await readFile(new URL(`../release/organic-critical/${template}.css`, import.meta.url),'utf8');
   const spanishPhoto = template === 'home' && html.includes('<figure class="hero-photo reveal">');
+  const originalBytes = spanishPhoto ? gzipSync(html).byteLength : 0;
+  const mobileSource = spanishPhoto
+    ? 'data:image/webp;base64,' + (await readFile(new URL('../static/images/v3/gym-organic-mobile.webp', import.meta.url))).toString('base64')
+    : '/static/images/v3/gym-organic-mobile.webp';
   html = html.replace(shared, (tag, href)=>`<style data-organic-critical>${template==='home'?fonts:''}\n${critical}</style>${spanishPhoto ? prioritizeSpanishPhoto(href) : `<link rel="stylesheet" href="${href}" media="print" onload="this.media='all'">`}<noscript>${tag}</noscript>`);
   if (template==='home') {
     html = html.replace(/<script[^>]+src="https:\/\/(?:challenges\.cloudflare\.com\/turnstile|www\.googletagmanager\.com\/gtag)[^"]*"[^>]*><\/script>/g,'')
@@ -90,12 +99,16 @@ async function adapt(html, template) {
       // The Spanish homepage also renders the photo as a foreground figure.
       // Match the backdrop media breakpoint so both can reuse the same request.
       .replace(/<figure class="hero-photo reveal">(\s*)<img src="[^"]*\/gym\.jpg"([^>]+)>/,
-        (_, space, attributes) => `<figure class="hero-photo">${space}<picture><source media="(max-width: 640px)" srcset="/static/images/v3/gym-organic-mobile.webp" type="image/webp"><img src="/static/images/v3/gym-organic.webp"${attributes}></picture>`)
-      .replace('</head>',`<style>${stableHero}</style>${startup}</head>`)
+        (_, space, attributes) => `<figure class="hero-photo">${space}<picture><source media="(max-width: 640px)" srcset="${mobileSource}" type="image/webp"><img src="/static/images/v3/gym-organic.webp"${attributes}></picture>`)
+      .replace('</head>',`<style>${stableHero}${spanishPhoto ? spanishBackdrop : ''}</style>${spanishPhoto ? '<noscript><style>@media(max-width:640px){#hero.hero:not(.organic-photo-loaded)::after{background-image:url("/static/images/v3/gym-organic-mobile.webp")}}</style></noscript>' : ''}${startup}</head>`)
       .replace(/<script src="([^"]*\/static\/website\.js)">/,'<script defer src="$1">');
   }
   if (spanishPhoto) {
     html = html.replace(/(<meta name="viewport"[^>]*>)/, `$1${spanishPreload}`);
+    const externalHero = html.replace(mobileSource, '/static/images/v3/gym-organic-mobile.webp');
+    if (gzipSync(html).byteLength - gzipSync(externalHero).byteLength > 30_000 || gzipSync(html).byteLength - originalBytes > 38_000) {
+      throw new Error('Spanish responsive inlining exceeded its CSS/image byte budget');
+    }
   }
   return html;
 }

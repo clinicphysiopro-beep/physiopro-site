@@ -20,9 +20,9 @@ test('organic templates preserve the shared stylesheet without a blocking defaul
     assert.doesNotMatch(html, /<script\b[^>]* src="https:\/\/(?:challenges\.cloudflare\.com|www\.googletagmanager\.com)/);
   }
   const spanish = await read('es/index.html');
-  assert.match(spanish, /<figure class="hero-photo">\s*<picture><source[^>]*gym-organic-mobile\.webp[^>]*><img[^>]*gym-organic\.webp[^>]*fetchpriority="high"[^>]*width="1152" height="1536">/);
+  assert.match(spanish, /<figure class="hero-photo">\s*<picture><source[^>]*data:image\/webp;base64,[A-Za-z0-9+/=]+[^>]*><img[^>]*gym-organic\.webp[^>]*fetchpriority="high"[^>]*width="1152" height="1536">/);
   assert.doesNotMatch(spanish, /<figure class="hero-photo reveal">/);
-  assert.match(spanish, /<meta name="viewport"[^>]*><link rel="preload" as="image" href="\/static\/images\/v3\/gym-organic-mobile\.webp"/);
+  assert.match(spanish, /<meta name="viewport"[^>]*><link rel="preload" as="image" href="\/static\/images\/v3\/gym-organic\.webp"/);
   assert.match(spanish, /document\.addEventListener\('load', photoReady, true\)/);
   const travel = await read('en/physical-therapy-chula-vista-tijuana.html');
   assert.doesNotMatch(travel, /data-organic-critical|website\.css/);
