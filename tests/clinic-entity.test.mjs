@@ -23,7 +23,7 @@ test('each canonical clinic schema in the sitemap uses the same real entity, pri
       clinicNodes++;
       assert.equal(c.name,'PhysioPro Rehab & Performance');
       assert.equal(c.telephone,'+52-663-487-5859');
-      assert.equal(c.address.streetAddress,'José María Velasco 2632');
+      assert.equal(c.address.streetAddress,'José María Velasco 2632, Zona Urbana Río Tijuana');
       assert.equal(c.address.postalCode,'22010');
       assert.equal(c.address.addressCountry,'MX');
       assert.equal(c.medicalSpecialty,'https://schema.org/Physiotherapy');
@@ -36,7 +36,9 @@ test('each canonical clinic schema in the sitemap uses the same real entity, pri
       assert.ok(c.sameAs.every(u=>!/(doctoralia|tiktok|UCRDX)/i.test(u)));
       const founder=c.founder.sameAs?c.founder:named(source).find(n=>n?.['@id']===c.founder['@id']);
       assert.match(founder.sameAs[0],/^https:\/\/www\.doctoralia\.com\.mx\/perfil\//);
-      assert.ok(!['geo','aggregateRating','review','priceRange','currenciesAccepted','paymentAccepted','potentialAction'].some(k=>Object.hasOwn(c,k)));
+      assert.ok(!['geo','aggregateRating','review','priceRange','potentialAction'].some(k=>Object.hasOwn(c,k)));
+      assert.equal(c.currenciesAccepted,'MXN');
+      assert.equal(c.paymentAccepted,new URL(url).pathname.startsWith('/es/')?'Efectivo en MXN, transferencia SPEI':'Cash in MXN, SPEI transfer');
       const offers=c.hasOfferCatalog.itemListElement;
       assert.equal(offers.length,5);
       assert.deepEqual(offers.filter(o=>Object.hasOwn(o,'price')).map(o=>[o.price,o.priceCurrency]),[[750,'MXN']]);

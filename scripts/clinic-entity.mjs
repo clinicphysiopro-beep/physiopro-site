@@ -46,12 +46,13 @@ export function buildClinicSchema(existing = {}, es = true) {
   return {
     ...baseFields, '@type':'MedicalClinic','@id':clinicID,
     name:'PhysioPro Rehab & Performance',url:base,telephone,
-    address:{'@type':'PostalAddress',streetAddress:'José María Velasco 2632',addressLocality:'Tijuana',addressRegion:'Baja California',postalCode:'22010',addressCountry:'MX'},
+    address:{'@type':'PostalAddress',streetAddress:'José María Velasco 2632, Zona Urbana Río Tijuana',addressLocality:'Tijuana',addressRegion:'Baja California',postalCode:'22010',addressCountry:'MX'},
     openingHoursSpecification:[
       {'@type':'OpeningHoursSpecification',dayOfWeek:['Monday','Tuesday','Wednesday','Thursday','Friday'],opens:'07:00',closes:'19:00'},
       {'@type':'OpeningHoursSpecification',dayOfWeek:'Saturday',opens:'07:00',closes:'15:00'},
     ],
     medicalSpecialty:'https://schema.org/Physiotherapy',
+    currenciesAccepted:'MXN',paymentAccepted:es?'Efectivo en MXN, transferencia SPEI':'Cash in MXN, SPEI transfer',
     contactPoint:{'@type':'ContactPoint',telephone,contactType:'customer service',availableLanguage:['Spanish','English']},
     hasMap:maps,
     sameAs:[...clinicProfiles],
