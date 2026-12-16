@@ -26,7 +26,7 @@ export async function buildClusters(dist){
   const route=r(l,slug),url=web+route,home=hub[l][0],hubRoute=hub[l][1];
   const match=langs.map(x=>[x==='es'?'es-MX':'en-US',web+r(x,content[k][x][0])]);
   const alt=[...match,...match.map(([code,href])=>[code.slice(0,2),href]),['x-default',match[1][1]]];
-  const offer=es?'Primera cita con Leonardo Machado: valoración y tratamiento por $750 MXN en Zona Río, Tijuana.':'First visit with Leonardo Machado: assessment and treatment for $750 MXN in Zona Río, Tijuana.';
+  const offer=es?'Primera cita 1:1 con Leonardo Machado, LFT: valoración y tratamiento por $750 MXN en Zona Río, Tijuana.':'First visit: one-on-one assessment and treatment with Leonardo Machado, LFT, for $750 MXN in Zona Río, Tijuana.';
   const msg=es?'Hola, me gustaría agendar la primera sesión de PhysioPro (valoración y tratamiento por $750 MXN).':'Hello, I’d like to book the first PhysioPro visit (assessment and treatment for $750 MXN).';
   const book='https://wa.me/526634875859?text='+encodeURIComponent(msg);
   const qas=[[q1,a1],[q2,a2]];
