@@ -51,6 +51,11 @@ export function buildClinicSchema(existing = {}, es = true) {
       {'@type':'OpeningHoursSpecification',dayOfWeek:['Monday','Tuesday','Wednesday','Thursday','Friday'],opens:'07:00',closes:'19:00'},
       {'@type':'OpeningHoursSpecification',dayOfWeek:'Saturday',opens:'07:00',closes:'15:00'},
     ],
+    amenityFeature:[
+      {'@type':'LocationFeatureSpecification',name:es?'Estacionamiento gratuito en el lugar':'Free on-site parking',value:true},
+      {'@type':'LocationFeatureSpecification',name:es?'Estacionamiento disponible en la calle':'Street parking available',value:true},
+      {'@type':'LocationFeatureSpecification',name:es?'Acceso para silla de ruedas':'Wheelchair access',value:false},
+    ],
     medicalSpecialty:'https://schema.org/Physiotherapy',
     currenciesAccepted:'MXN',paymentAccepted:es?'Efectivo en MXN, transferencia SPEI':'Cash in MXN, SPEI transfer',
     contactPoint:{'@type':'ContactPoint',telephone,contactType:'customer service',availableLanguage:['Spanish','English']},
