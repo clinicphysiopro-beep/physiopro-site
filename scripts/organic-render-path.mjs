@@ -30,6 +30,36 @@ const startup = `<script>
   }, { once:true });
 })();
 </script>`;
+// The Spanish foreground image is the first-fold focal point. Start its
+// request ahead of script/CSS, then load enhancement styles before interaction.
+const prioritizeSpanishPhoto = (href) => `<script>
+(() => {
+  let started = false;
+  const enhance = () => {
+    if (started) return;
+    started = true;
+    const link = document.createElement('link');
+    link.rel = 'stylesheet';
+    link.href = ${JSON.stringify(href)};
+    document.head.append(link);
+    document.removeEventListener('load', photoReady, true);
+    document.removeEventListener('error', photoReady, true);
+    for (const event of ['pointerdown','focusin','wheel','touchmove']) {
+      document.removeEventListener(event, enhance, true);
+    }
+  };
+  function photoReady(event) {
+    if (event.target.matches?.('#hero .hero-photo img')) enhance();
+  }
+  document.addEventListener('load', photoReady, true);
+  document.addEventListener('error', photoReady, true);
+  for (const event of ['pointerdown','focusin','wheel','touchmove']) {
+    document.addEventListener(event, enhance, {capture:true, passive:true, once:true});
+  }
+  window.addEventListener('load', enhance, {once:true});
+})();
+</script>`;
+const spanishPreload = `<link rel="preload" as="image" href="/static/images/v3/gym-organic-mobile.webp" type="image/webp" media="(max-width: 640px)" fetchpriority="high"><link rel="preload" as="image" href="/static/images/v3/gym-organic.webp" type="image/webp" media="(min-width: 641px)" fetchpriority="high">`;
 export async function optimizeOrganicRenderPath(dist) {
   for (const lang of ['en', 'es']) {
     const directory = path.join(dist, lang);
@@ -51,7 +81,8 @@ async function adapt(html, template) {
   const shared = /<link rel="stylesheet" href="([^"]*\/static\/website\.css)">/;
   if (!shared.test(html)) throw new Error(`Missing expected stylesheet: ${template}`);
   const critical = await readFile(new URL(`../release/organic-critical/${template}.css`, import.meta.url),'utf8');
-  html = html.replace(shared, (tag, href)=>`<style data-organic-critical>${template==='home'?fonts:''}\n${critical}</style><link rel="stylesheet" href="${href}" media="print" onload="this.media='all'"><noscript>${tag}</noscript>`);
+  const spanishPhoto = template === 'home' && html.includes('<figure class="hero-photo reveal">');
+  html = html.replace(shared, (tag, href)=>`<style data-organic-critical>${template==='home'?fonts:''}\n${critical}</style>${spanishPhoto ? prioritizeSpanishPhoto(href) : `<link rel="stylesheet" href="${href}" media="print" onload="this.media='all'">`}<noscript>${tag}</noscript>`);
   if (template==='home') {
     html = html.replace(/<script[^>]+src="https:\/\/(?:challenges\.cloudflare\.com\/turnstile|www\.googletagmanager\.com\/gtag)[^"]*"[^>]*><\/script>/g,'')
       .replace(/^\s*<link[^>]*https:\/\/fonts\.(?:googleapis|gstatic)\.com[^>]*>/gm,'')
@@ -62,6 +93,9 @@ async function adapt(html, template) {
         (_, space, attributes) => `<figure class="hero-photo">${space}<picture><source media="(max-width: 640px)" srcset="/static/images/v3/gym-organic-mobile.webp" type="image/webp"><img src="/static/images/v3/gym-organic.webp"${attributes}></picture>`)
       .replace('</head>',`<style>${stableHero}</style>${startup}</head>`)
       .replace(/<script src="([^"]*\/static\/website\.js)">/,'<script defer src="$1">');
+  }
+  if (spanishPhoto) {
+    html = html.replace(/(<meta name="viewport"[^>]*>)/, `$1${spanishPreload}`);
   }
   return html;
 }
