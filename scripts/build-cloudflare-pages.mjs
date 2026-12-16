@@ -1,3 +1,4 @@
+import { optimizeExerciseFunnel } from "./ep-funnel-render-path.mjs";
 import { optimizeOrganicRenderPath } from "./organic-render-path.mjs";
 import { renderClinicalDepth } from "./render-clinical-depth.mjs";
 import { wireSiteNavigation } from "./site-link-graph.mjs";
@@ -150,6 +151,7 @@ const publicEntityIndex = await buildPublicEntityIndex(dist);
 console.log(`Public entity/llms-full coverage: ${JSON.stringify(publicEntityIndex)}`);
 
 await optimizeOrganicRenderPath(dist);
+await optimizeExerciseFunnel(dist);
 
 const entries = await readdir(dist);
 for (const entry of entries) {

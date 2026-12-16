@@ -5,7 +5,7 @@ import {execFileSync} from 'node:child_process';
 const root=new URL('../',import.meta.url), site='https://physioprotijuana.com';
 const read=f=>readFile(new URL(f,root),'utf8');
 test('bilingual travel guide output, sitemap parity and contact discovery',async()=>{
-  execFileSync('npm',['run','build'],{cwd:root});
+  execFileSync(process.execPath,['scripts/build-cloudflare-pages.mjs'],{cwd:root});
   const data=JSON.parse(await read('content/visit-origins.json'));
   const sitemap=await read('dist/sitemap.xml'), llms=await read('dist/llms.txt');
   const locations=[...sitemap.matchAll(/<loc>([^<]+)/g)].map(x=>x[1]);

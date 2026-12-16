@@ -6,7 +6,7 @@
   const attribution = window.sncAttribution;
   if (attribution) {
     const attr = attribution.fromSearch(window.location.search);
-    const query = attribution.toQuery(attr);
+    const query = attribution.toQuery(attr, window.location.search);
     const tag = attribution.waTag(attr);
     if (tag) {
       document.querySelectorAll('a[data-wa][href^="https://wa.me/"]').forEach((a) => {
@@ -20,7 +20,7 @@
     if (query) {
       document.querySelectorAll("a[data-snc-link]").forEach((a) => {
         const href = a.getAttribute("href");
-        if (href && href.indexOf("?") === -1 && href.indexOf("#") === -1) a.setAttribute("href", href + query);
+        if (href && href.indexOf("?") === -1 && href.indexOf("#") === -1 && new URL(a.href).origin === window.location.origin) a.setAttribute("href", href + query);
       });
     }
   }

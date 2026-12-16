@@ -54,13 +54,23 @@ test('each canonical clinic schema in the sitemap uses the same real entity, pri
   console.log(`Validated ${clinicNodes} exact clinic nodes across ${routes.length} sitemap URLs`);
 });
 
-test('all protected funnel inputs and output files byte-identical',async()=>{
+test('exercise funnel build touches only expected landing HTML; assets remain byte-identical',async()=>{
   let checked=0;
   async function visit(root) {
     for(const e of await readdir(root,{withFileTypes:true})){
       const f=path.join(root,e.name);
       if(e.isDirectory())await visit(f);
-      else{assert.deepEqual(await readFile(path.join(dist,f)),await readFile(f),f);checked++;}
+      else {
+        const output=await readFile(path.join(dist,f));
+        if (/index\.html$/.test(f) && !f.startsWith('static')) {
+          const html=output.toString('utf8');
+          assert.match(html, /<style data-ep-inline>/, f);
+          assert.match(html, /<meta name="robots" content="noindex, nofollow, noarchive">/, f);
+          assert.match(html, /https:\/\/wa\.me\/526634875859\?text=/, f);
+          assert.doesNotMatch(html, /<iframe[^>]+youtube|connect\.facebook\.net|\/api\/meta-capi/, f);
+        } else assert.ok(output.equals(await readFile(f)), f);
+        checked++;
+      }
     }
   }
   for(const directory of protectedRoots) await visit(directory);

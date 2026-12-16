@@ -15,8 +15,11 @@
     }
     return out;
   };
-  const toQuery = (attr) => {
+  const toQuery = (attr, search) => {
     const parts = KEYS.filter((key) => attr[key]).map((key) => key + "=" + encodeURIComponent(attr[key]));
+    // A click ID is only for recognized first-party navigation; never add it to a WhatsApp payload.
+    const click = new URLSearchParams(search || "").get("fbclid");
+    if (click && /^[A-Za-z0-9_-]{1,256}$/.test(click) && attr.utm_campaign && epRef(attr)) parts.push("fbclid=" + encodeURIComponent(click));
     return parts.length ? "?" + parts.join("&") : "";
   };
   // Approved EP creative ids (utm_content) -> visible reference. Exact, case-sensitive match; anything else yields no reference.

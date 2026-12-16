@@ -24,14 +24,14 @@
   // Allow-listed utm_* only (see snc-attribution.js); never answers. Empty string when absent, malformed or the helper is missing.
   const carriedQuery = () => {
     const attribution = window.sncAttribution;
-    return attribution ? attribution.toQuery(attribution.fromSearch(window.location.search)) : "";
+    return attribution ? attribution.toQuery(attribution.fromSearch(window.location.search), window.location.search) : "";
   };
   // Internal links marked data-snc-link (language switch, no-JS fallbacks) keep the same allow-listed utm_* values; never answers.
   const carried = carriedQuery();
   if (carried) {
     document.querySelectorAll("a[data-snc-link]").forEach((a) => {
       const href = a.getAttribute("href");
-      if (href && href.indexOf("?") === -1 && href.indexOf("#") === -1) a.setAttribute("href", href + carried);
+      if (href && href.indexOf("?") === -1 && href.indexOf("#") === -1 && new URL(a.href).origin === window.location.origin) a.setAttribute("href", href + carried);
     });
   }
   const proceed = () => {
