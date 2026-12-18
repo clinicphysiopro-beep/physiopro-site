@@ -228,6 +228,27 @@
     }
     </script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does the first visit include?", "acceptedAnswer": {"@type": "Answer", "text": "The 60-minute, one-on-one first visit costs $750 MXN and includes an evaluation and treatment when appropriate. The price is for the initial visit only."}}, {"@type": "Question", "name": "Can I receive care in English if I am coming from the United States?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We offer care in English and Spanish at the clinic in Zona Río, Tijuana. Check border waits and the local route separately, and confirm your appointment before traveling."}}, {"@type": "Question", "name": "Do I need imaging before my first appointment?", "acceptedAnswer": {"@type": "Answer", "text": "No imaging is required just to book. Bring any relevant results you already have. A clinician can advise if further evaluation or imaging is appropriate."}}, {"@type": "Question", "name": "How do I make an appointment?", "acceptedAnswer": {"@type": "Answer", "text": "Message +52 663 487 5859 on WhatsApp. Your appointment is confirmed when the clinic replies with an agreed time."}}, {"@type": "Question", "name": "Is parking available?", "acceptedAnswer": {"@type": "Answer", "text": "Free on-site parking and street parking are both available at the clinic (José María Velasco 2632, Zona Urbana Río Tijuana). Note: our facility is currently not wheelchair accessible."}}, {"@type": "Question", "name": "Is the clinic wheelchair accessible?", "acceptedAnswer": {"@type": "Answer", "text": "No. Our facility is currently not wheelchair accessible. If you have questions about access, please contact the clinic before traveling."}}, {"@type": "Question", "name": "What payment methods do you accept?", "acceptedAnswer": {"@type": "Answer", "text": "We accept MXN and USD cash, Visa, Mastercard, American Express, Discover, and NFC contactless payments. The first-visit price is quoted in MXN."}}, {"@type": "Question", "name": "How does physiotherapy differ from Exercise Prescription?", "acceptedAnswer": {"@type": "Answer", "text": "Physiotherapy is clinical care for pain, injury, and rehabilitation. Exercise Prescription is a separate, nonclinical, individualized exercise program with a three-month minimum. It is not a substitute for clinical care."}}]}</script>
+    <style>
+        .contact-hero-booking { display: none; }
+        @media (max-width: 640px) {
+            .page-hero.contact-page-hero { padding-block: 96px 28px; }
+            .contact-page-hero h1 { margin-top: 10px; }
+            .contact-page-hero .page-hero-sub { margin-top: 12px; }
+            .contact-hero-booking {
+                display: grid;
+                justify-items: start;
+                gap: 10px;
+                margin-top: 18px;
+                padding: 16px;
+                background: var(--surface);
+                border: 1px solid var(--line);
+                border-radius: 12px;
+            }
+            .contact-hero-booking p { margin: 0; font-size: 0.875rem; line-height: 1.45; }
+            .contact-hero-booking .contact-hero-offer { font-size: 1rem; font-weight: 700; }
+            .contact-hero-booking .button { min-height: 44px; max-width: 100%; text-transform: none; letter-spacing: 0.02em; clip-path: none; border-radius: 6px; }
+        }
+    </style>
 </head>
 <body>
     <div class="site-shell">
@@ -324,10 +345,15 @@
         <main id="main-content">
 
             <!-- PAGE HERO -->
-            <section class="page-hero">
+            <section class="page-hero contact-page-hero">
                 <p class="eyebrow">Contact</p>
                 <h1>Get in touch.</h1>
                 <p class="page-hero-sub">Book directly on WhatsApp, call, or ask a question before you commit. Responses typically within a few hours, Monday through Friday.</p>
+                <div class="contact-hero-booking">
+                    <p class="contact-hero-offer">First visit: $750 MXN · 60 min (1-on-1 evaluation + treatment on Day 1)</p>
+                    <p class="contact-hero-logistics">Mon–Fri 7:00 AM–7:00 PM · Sat 7:00 AM–3:00 PM · Free parking · Not wheelchair accessible</p>
+                    <a class="button button-primary" href="https://wa.me/526634875859?text=Hello%2C%20I%27m%20interested%20in%20booking%20an%20evaluation%20at%20PhysioPro" target="_blank" rel="noopener noreferrer">Book via WhatsApp</a>
+                </div>
             </section>
 
             <!-- CONTACT METHODS -->
