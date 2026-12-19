@@ -57,7 +57,7 @@ export function buildClinicSchema(existing = {}, es = true) {
       {'@type':'LocationFeatureSpecification',name:es?'Acceso para silla de ruedas':'Wheelchair access',value:false},
     ],
     medicalSpecialty:'https://schema.org/Physiotherapy',
-    currenciesAccepted:'MXN',paymentAccepted:es?'Efectivo en MXN, transferencia SPEI':'Cash in MXN, SPEI transfer',
+    currenciesAccepted:'MXN',paymentAccepted:es?'Efectivo en MXN, transferencia SPEI, tarjeta':'Cash in MXN, SPEI transfer, card',
     contactPoint:{'@type':'ContactPoint',telephone,contactType:'customer service',availableLanguage:['Spanish','English']},
     hasMap:maps,
     sameAs:[...clinicProfiles],
