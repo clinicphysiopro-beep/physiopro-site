@@ -52,8 +52,8 @@ export function buildClinicSchema(existing = {}, es = true) {
       {'@type':'OpeningHoursSpecification',dayOfWeek:'Saturday',opens:'07:00',closes:'15:00'},
     ],
     amenityFeature:[
-      {'@type':'LocationFeatureSpecification',name:es?'Estacionamiento gratuito en el lugar':'Free on-site parking',value:true},
-      {'@type':'LocationFeatureSpecification',name:es?'Estacionamiento disponible en la calle':'Street parking available',value:true},
+      {'@type':'LocationFeatureSpecification',name:es?'Estacionamiento gratuito en la clínica':'Free parking at the clinic',value:true},
+      {'@type':'LocationFeatureSpecification',name:es?'Estacionamiento en la calle':'Street parking nearby',value:true},
       {'@type':'LocationFeatureSpecification',name:es?'Acceso para silla de ruedas':'Wheelchair access',value:false},
     ],
     medicalSpecialty:'https://schema.org/Physiotherapy',
