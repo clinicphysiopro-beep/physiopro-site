@@ -884,7 +884,7 @@ const setupChatWidget = () => {
     host.id = "physio-chat";
     host.className = "pchat";
     host.innerHTML = [
-        '<div class="pchat-panel" id="pchat-panel" hidden>',
+        '<div class="pchat-panel" id="pchat-panel" role="region" aria-label="PhysioPro Assistant" hidden>',
             '<div class="pchat-header">',
                 '<span class="pchat-title">PhysioPro Assistant</span>',
                 '<button class="pchat-close" id="pchat-close" aria-label="Close chat">×</button>',
@@ -897,7 +897,7 @@ const setupChatWidget = () => {
                 '<button class="pchat-send" id="pchat-send" aria-label="Send">→</button>',
             '</div>',
         '</div>',
-        '<button class="pchat-bubble" id="pchat-bubble" aria-label="Open chat assistant" aria-expanded="false">',
+        '<button class="pchat-bubble" id="pchat-bubble" aria-label="Open chat assistant" aria-expanded="false" aria-controls="pchat-panel">',
             '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>',
         '</button>'
     ].join("");
@@ -962,6 +962,11 @@ const setupChatWidget = () => {
             btn.addEventListener("click", () => {
                 topicsEl.innerHTML = "";
                 addMsg(t.label, "pchat-msg--user");
+                if (input && typeof input.focus === "function") {
+                    input.focus();
+                } else if (closeBtn && typeof closeBtn.focus === "function") {
+                    closeBtn.focus();
+                }
                 void handleMessage(t.label);
             });
             topicsEl.appendChild(btn);
@@ -1028,12 +1033,20 @@ const setupChatWidget = () => {
         if (typeof gtag === "function") {
             gtag("event", "chat_open", { event_category: "chat" });
         }
+        // Non-modal chat: focus close button on open (avoids unsolicited phone keyboard/viewport collapse)
+        if (closeBtn && typeof closeBtn.focus === "function") {
+            closeBtn.focus();
+        }
     };
 
     const closeChat = () => {
+        const wasOpen = isOpen;
         isOpen = false;
         panel.hidden = true;
         bubble.setAttribute("aria-expanded", "false");
+        if (wasOpen && bubble && typeof bubble.focus === "function") {
+            bubble.focus();
+        }
     };
 
     bubble.addEventListener("click", () => (isOpen ? closeChat() : openChat()));
