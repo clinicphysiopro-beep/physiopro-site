@@ -30,7 +30,7 @@ async function queueTrackedClinicLead(context, ask) {
     phone: ask.phone || null,
     email: ask.email,
     goal: ask.question,
-    consent_whatsapp: true,
+    consent_whatsapp: ask.consent === true,
     utm_source: ask.utm_source || null,
     utm_medium: ask.utm_medium || null,
     utm_campaign: ask.utm_campaign || null,

@@ -360,6 +360,7 @@ const setupLeadCapture = () => {
                 full_name: name,
                 phone: phone,
                 goal: goal,
+                consent: consent,
                 turnstileToken,
                 page_path: window.location.pathname,
                 source: utms.utm_source || "website",
@@ -425,7 +426,7 @@ const setupAskForm = () => {
         const consent = Boolean(formData.get("consent"));
         const turnstileToken = getTurnstileToken("ask");
 
-        if (!name || !email || !question || !consent) return;
+        if (!name || !email || !phone || !question || !consent) return;
         if (!turnstileToken) {
             setAskStatus(I18N[LANG].verifyBeforeSubmit, "error");
             return;
@@ -448,6 +449,7 @@ const setupAskForm = () => {
                 email,
                 phone,
                 question,
+                consent: consent,
                 turnstileToken,
                 page_path: window.location.pathname,
                 source: utms.utm_source || "website",
