@@ -1,0 +1,522 @@
+{
+  "https://physioprotijuana.com/": {
+    "date": "2026-12-22",
+    "basis": "58639caa independently verified seven-page published wording update"
+  },
+  "https://physioprotijuana.com/es/": {
+    "date": "2026-12-22",
+    "basis": "58639caa independently verified seven-page published wording update"
+  },
+  "https://physioprotijuana.com/first-session": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/primera-sesion": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/contact": {
+    "date": "2026-12-22",
+    "basis": "58639caa independently verified seven-page published wording update"
+  },
+  "https://physioprotijuana.com/es/contacto": {
+    "date": "2026-12-22",
+    "basis": "58639caa independently verified seven-page published wording update"
+  },
+  "https://physioprotijuana.com/about-leonardo": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/acerca-de-leonardo": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/ankle-sprain": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/esguince-de-tobillo": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/tennis-golfers-elbow": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/codo-de-tenista-y-golfista": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/hip-pain": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/dolor-de-cadera": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/knee-pain": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/dolor-de-rodilla": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/back-pain": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/dolor-de-espalda": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/shoulder-pain": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/dolor-de-hombro": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/neck-pain": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/dolor-de-cuello": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/sports-injuries": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/lesiones-deportivas": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/post-surgical-rehab": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/rehabilitacion-postquirurgica": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/return-to-sport": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/regreso-al-deporte": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/return-to-running": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/regreso-a-correr": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/combat-sports-rehab": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/rehabilitacion-en-deportes-de-combate": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/why-physical-therapy-didnt-work-the-first-time": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/por-que-la-fisioterapia-no-funciono-la-primera-vez": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/can-you-keep-training-while-injured": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/puedes-seguir-entrenando-lesionado": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/what-happens-during-your-first-session": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/que-pasa-en-tu-primera-sesion": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/do-you-need-an-mri-before-physical-therapy": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/necesitas-una-resonancia-antes-de-fisioterapia": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/how-return-to-sport-testing-works": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/como-funciona-la-evaluacion-de-regreso-al-deporte": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/reviews": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/resenas": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/success-stories": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/casos-de-exito": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/videos": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/videos": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/resources": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/recursos": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/who-we-help": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/a-quien-ayudamos": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/what-we-treat": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/que-tratamos": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/faq": {
+    "date": "2026-12-22",
+    "basis": "58639caa independently verified seven-page published wording update"
+  },
+  "https://physioprotijuana.com/es/preguntas-frecuentes": {
+    "date": "2026-12-22",
+    "basis": "58639caa independently verified seven-page published wording update"
+  },
+  "https://physioprotijuana.com/ask-leonardo": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/preguntale-a-leonardo": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/body-resources": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/recursos-corporales": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/sports-performance": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/rendimiento-deportivo": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/knee": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/rodilla": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/knee-mobility": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/movilidad-de-rodilla": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/knee-strength": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/fuerza-de-rodilla": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/knee-return-to-sport": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/regreso-al-rendimiento-rodilla": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/low-back": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/espalda-baja": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/low-back-mobility": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/movilidad-de-espalda-baja": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/low-back-strength": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/fuerza-de-espalda-baja": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/low-back-return-to-sport": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/regreso-al-rendimiento-espalda-baja": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/return-to-performance": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/regreso-al-rendimiento": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/knee-readiness-check": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/evaluacion-de-rodilla": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/shoulder": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/hombro": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/shoulder-mobility": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/movilidad-de-hombro": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/shoulder-strength": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/fuerza-de-hombro": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/shoulder-return-to-sport": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/regreso-al-rendimiento-hombro": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/shoulder-readiness-check": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/evaluacion-de-hombro": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/jumping-landing": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/saltos-y-aterrizajes": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/tijuana-san-diego-physical-therapy": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/precio-fisioterapia-tijuana": {
+    "date": "2026-12-22",
+    "basis": "58639caa independently verified seven-page published wording update"
+  },
+  "https://physioprotijuana.com/es/fisioterapia-rodilla-lca-tijuana": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/en/acl-knee-rehab-tijuana": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/tratamiento-ciatica-espalda-baja-tijuana": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/en/sciatica-low-back-pain-tijuana": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/rehabilitacion-hombro-tijuana": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/en/shoulder-rehab-tijuana": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/fisioterapia-deportiva-corredores-tijuana": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/en/sports-running-physical-therapy-tijuana": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/rehabilitacion-postoperatoria-tijuana": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/en/post-surgical-rehab-tijuana": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/fisioterapia-tobillo-esguince-tijuana": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/en/ankle-sprain-rehab-tijuana": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/fisioterapia-cerca-garita-san-ysidro": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/en/physical-therapy-near-san-diego-border": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/fisioterapia-zona-rio-tijuana-guia": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/en/zona-rio-tijuana-physical-therapy-guide": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/fisioterapia-sin-seguro-tijuana-san-diego": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: structured-data"
+  },
+  "https://physioprotijuana.com/en/cash-pay-physical-therapy-tijuana-san-diego": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: structured-data"
+  },
+  "https://physioprotijuana.com/es/fisioterapia-deportiva-jiu-jitsu-crossfit-tijuana": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: structured-data"
+  },
+  "https://physioprotijuana.com/en/sports-physical-therapy-jiu-jitsu-crossfit-tijuana": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: structured-data"
+  },
+  "https://physioprotijuana.com/es/ciatica-sin-cirugia-tijuana": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: structured-data"
+  },
+  "https://physioprotijuana.com/en/non-surgical-sciatica-relief-tijuana": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: structured-data"
+  },
+  "https://physioprotijuana.com/es/fisioterapia-pacientes-chula-vista-tijuana": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: structured-data"
+  },
+  "https://physioprotijuana.com/en/physical-therapy-chula-vista-tijuana": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: structured-data"
+  },
+  "https://physioprotijuana.com/es/fisioterapia-garita-san-ysidro-tijuana": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: structured-data"
+  },
+  "https://physioprotijuana.com/en/physical-therapy-san-ysidro-border": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: structured-data"
+  },
+  "https://physioprotijuana.com/es/fisioterapia-otay-mesa-tijuana": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: structured-data"
+  },
+  "https://physioprotijuana.com/en/physical-therapy-otay-ranch-otay-mesa": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: structured-data"
+  },
+  "https://physioprotijuana.com/es/fisioterapia-playas-de-tijuana": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/en/physical-therapy-playas-de-tijuana": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/fisioterapia-hipodromo-chapultepec-tijuana": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/en/physical-therapy-hipodromo-chapultepec-tijuana": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: visible copy and structured-data"
+  },
+  "https://physioprotijuana.com/es/fisioterapia-rosarito-tijuana": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: structured-data"
+  },
+  "https://physioprotijuana.com/en/physical-therapy-rosarito-tijuana": {
+    "date": "2026-12-19",
+    "basis": "2169c9e767 independently built before/after parking content/structured-data change: structured-data"
+  }
+}
