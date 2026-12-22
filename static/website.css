@@ -3477,17 +3477,38 @@ p {
     background: rgba(255, 138, 0, 0.1);
 }
 
+.pchat-bubble:focus-visible {
+    outline: 2px solid #ffffff;
+    outline-offset: 3px;
+}
+
 @media (max-width: 640px) {
+    body {
+        padding-bottom: 84px;
+    }
+
     .pchat {
-        left: auto;
-        right: 20px;
-        bottom: 82px;
+        left: 14px;
+        right: auto;
+        bottom: 18px;
+    }
+
+    .pchat-bubble {
+        width: 48px;
+        height: 48px;
+    }
+
+    .sticky-whatsapp {
+        left: 72px;
+        right: 14px;
+        width: auto;
     }
 
     .pchat-panel {
-        left: auto;
-        right: 0;
-        width: calc(100vw - 40px);
+        left: 0;
+        right: auto;
+        bottom: 60px;
+        width: calc(100vw - 28px);
         max-width: 340px;
         max-height: 420px;
     }
@@ -5380,4 +5401,19 @@ p {
         align-items: center;
         min-height: 44px;
     }
+}
+
+/* Standalone accessibility fixes (OUTSTANDING_CLOSEOUT — staged, not deployed) */
+.pchat-input:focus-visible {
+    outline: 2px solid #ff8a00;
+    outline-offset: 2px;
+    box-shadow: 0 0 0 3px rgba(255, 138, 0, 0.28);
+}
+
+.sticky-whatsapp:focus-visible {
+    transform: translateY(0) !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    outline: 2px solid #ff8a00;
+    outline-offset: 3px;
 }
