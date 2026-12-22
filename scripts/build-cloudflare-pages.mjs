@@ -153,6 +153,21 @@ console.log(`Public entity/llms-full coverage: ${JSON.stringify(publicEntityInde
 await optimizeOrganicRenderPath(dist);
 await optimizeExerciseFunnel(dist);
 
+// Stable per-route lastmod dates backed by significant published modifications.
+// Unmapped routes omit lastmod until a date is corroborated; never use build time.
+const lastmodEvidence = JSON.parse(await readFile(path.join(root, "content", "sitemap-lastmod-evidence.json"), "utf8"));
+const sitemapFile = path.join(dist, "sitemap.xml");
+const sitemapXml = await readFile(sitemapFile, "utf8");
+const updatedSitemap = sitemapXml.replace(/<url>[\s\S]*?<\/url>/g, block => {
+  const loc = block.match(/<loc>([^<]+)<\/loc>/);
+  if (!loc) return block;
+  const clean = block.replace(/\s*<lastmod>[^<]*<\/lastmod>/g, "");
+  const date = lastmodEvidence[loc[1]]?.date;
+  if (!date || !/^\d{4}-\d{2}-\d{2}$/.test(date)) return clean;
+  return clean.replace(loc[0], loc[0] + "\n    <lastmod>" + date + "</lastmod>");
+});
+await writeFile(sitemapFile, updatedSitemap);
+
 const entries = await readdir(dist);
 for (const entry of entries) {
   if (entry.endsWith(".md") || entry === "wrangler.toml" || entry === "functions" || entry === "node_modules" || entry === "release") {
