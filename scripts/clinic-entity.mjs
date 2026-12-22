@@ -60,6 +60,7 @@ export function buildClinicSchema(existing = {}, es = true) {
     currenciesAccepted:'MXN',paymentAccepted:es?'Efectivo en MXN, transferencia SPEI, tarjeta':'Cash in MXN, SPEI transfer, card',
     contactPoint:{'@type':'ContactPoint',telephone,contactType:'customer service',availableLanguage:['Spanish','English']},
     hasMap:maps,
+    geo:{'@type':'GeoCoordinates',latitude:32.5212385,longitude:-117.0134551},
     sameAs:[...clinicProfiles],
     areaServed:{'@type':'City',name:'Tijuana'},
     founder:{'@type':'Person','@id':base+'/#leonardo',name:'Leonardo Machado',honorificSuffix:'LFT',
