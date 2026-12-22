@@ -11,6 +11,8 @@ const clinicProfiles = [
   'https://www.instagram.com/physio_pro_recovery',
   'https://www.facebook.com/profile.php?id=61580489080207',
   'https://www.youtube.com/@PhysioProClinic',
+  'https://www.tiktok.com/@physiopro0',
+  'https://www.threads.com/@physio_pro_recovery',
   maps,
 ];
 const telephone = '+52-663-487-5859';
