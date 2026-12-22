@@ -334,6 +334,7 @@ export function validateLeadPayload(payload) {
   if (!isValidName(name)) return { ok: false, error: "invalid_name" };
   if (!isValidPhone(phone)) return { ok: false, error: "invalid_phone" };
   if (!goal) return { ok: false, error: "invalid_goal" };
+  if (payload.consent !== true) return { ok: false, error: "consent_required" };
 
   return {
     ok: true,
@@ -341,6 +342,7 @@ export function validateLeadPayload(payload) {
       full_name: name,
       phone,
       goal,
+      consent: true,
       page_path: pagePath,
       turnstileToken,
       utm_source: cleanText(payload.utm_source, 64),
@@ -363,8 +365,9 @@ export function validateAskPayload(payload) {
 
   if (!isValidName(name)) return { ok: false, error: "invalid_name" };
   if (!isValidEmail(email)) return { ok: false, error: "invalid_email" };
-  if (phone && !isValidPhone(phone)) return { ok: false, error: "invalid_phone" };
+  if (!isValidPhone(phone)) return { ok: false, error: "invalid_phone" };
   if (question.length < 8) return { ok: false, error: "invalid_question" };
+  if (payload.consent !== true) return { ok: false, error: "consent_required" };
 
   return {
     ok: true,
@@ -373,6 +376,7 @@ export function validateAskPayload(payload) {
       email,
       phone,
       question,
+      consent: true,
       page_path: pagePath,
       turnstileToken,
       utm_source: cleanText(payload.utm_source, 64),
